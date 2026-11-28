@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" preserveAspectRatio="none">
+  <!-- Bandeira do Brasil simplificada para o tamanho em que aparece (uns 50 px): sem o lema,
+       com as estrelas como pontinhos, nas cores um pouco mais sóbrias da paleta -->
+  <rect width="200" height="140" fill="#1F8A4F"/>
+  <path d="M17 70L100 13L183 70L100 127Z" fill="#F2C230"/>
+  <circle cx="100" cy="70" r="35" fill="#21407E"/>
+  <path d="M66 63Q100 50 134 70L133 77Q100 58 67 70Z" fill="#F4F0E6"/>
+  <g fill="#F4F0E6">
+    <circle cx="86" cy="84" r="1.8"/><circle cx="95" cy="92" r="1.6"/><circle cx="104" cy="86" r="1.8"/>
+    <circle cx="114" cy="94" r="1.5"/><circle cx="100" cy="99" r="1.6"/><circle cx="121" cy="84" r="1.4"/>
+    <circle cx="80" cy="93" r="1.4"/><circle cx="108" cy="78" r="1.3"/>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none" stroke="#FFE7DC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Padrão da abertura: itens de dignidade menstrual em traço.
+       Ladrilho de 480 px que se repete sem emenda (nada encosta na borda). -->
+
+  <!-- gota -->
+  <g transform="translate(64 74) rotate(-14)">
+    <path d="M0 -27C0 -27 -19 -3 -19 10a19 19 0 0 0 38 0C19 -3 0 -27 0 -27Z"/>
+    <path d="M-9 9a9 9 0 0 0 6 9"/>
+  </g>
+
+  <!-- absorvente externo com abas: corpo em amendoim, abas no meio, costura tracejada -->
+  <g transform="translate(186 196) rotate(22)">
+    <path d="M0 -35C12 -35 16 -28 15 -18C14 -10 11 -6 11 0C11 6 14 10 15 18C16 28 12 35 0 35C-12 35-16 28-15 18C-14 10-11 6-11 0C-11 -6-14 -10-15 -18C-16 -28-12 -35 0 -35Z"/>
+    <path d="M11 -8C23 -8 27 -4 27 0S23 8 11 8"/>
+    <path d="M-11 -8C-23 -8-27 -4-27 0S-23 8-11 8"/>
+    <path d="M0 -26C7 -26 9 -21 8 -15C7 -8 5 -5 5 0S7 8 8 15C9 21 7 26 0 26S-9 21-8 15C-7 8-5 5-5 0S-7 -8-8 -15C-9 -21-7 -26 0 -26Z" stroke-dasharray="1.5 5" opacity=".8"/>
+  </g>
+
+  <!-- coletor menstrual: corpo em U com aba de borda e o cabinho de puxar -->
+  <g transform="translate(304 72) rotate(-10)">
+    <path d="M-18 -22C-18 2-11 14 0 14S18 2 18 -22Z"/>
+    <path d="M-18 -15H18"/>
+    <path d="M-9 -4C-8 2-5 6-1 8" opacity=".7"/>
+    <path d="M0 14V22"/>
+    <circle cx="0" cy="25" r="3"/>
+  </g>
+
+  <!-- calendário com o dia marcado -->
+  <g transform="translate(420 196) rotate(8)">
+    <rect x="-24" y="-20" width="48" height="44" rx="7"/>
+    <path d="M-24 -7h48"/>
+    <path d="M-12 -26v10M12 -26v10"/>
+    <circle cx="9" cy="10" r="7"/>
+    <path d="M-13 4h1M-4 4h1M-13 15h1M-4 15h1"/>
+  </g>
+
+  <!-- calcinha menstrual -->
+  <g transform="translate(66 312) rotate(10)">
+    <path d="M-27 -14h54l-3 11c-9 2-15 10-16 20h-16c-1-10-7-18-16-20Z"/>
+    <path d="M-27 -7h54" opacity=".7"/>
+  </g>
+
+  <!-- lua: o ciclo -->
+  <g transform="translate(186 430) rotate(-22)">
+    <path d="M6 -21.2A22 22 0 1 0 6 21.2A26 26 0 0 1 6 -21.2Z"/>
+  </g>
+
+  <!-- absorvente interno com cordão -->
+  <g transform="translate(304 308) rotate(26)">
+    <rect x="-8" y="-28" width="16" height="40" rx="8"/>
+    <path d="M-8 -12h16" opacity=".7"/>
+    <path d="M0 12c0 6 5 8 5 14s-5 7-5 12"/>
+  </g>
+
+  <!-- flor -->
+  <g transform="translate(420 428)">
+    <circle cx="0" cy="0" r="6"/>
+    <path d="M0 -6c-8-8-8-20 0-22c8 2 8 14 0 22Z"/>
+    <path d="M0 -6c-8-8-8-20 0-22c8 2 8 14 0 22Z" transform="rotate(72)"/>
+    <path d="M0 -6c-8-8-8-20 0-22c8 2 8 14 0 22Z" transform="rotate(144)"/>
+    <path d="M0 -6c-8-8-8-20 0-22c8 2 8 14 0 22Z" transform="rotate(216)"/>
+    <path d="M0 -6c-8-8-8-20 0-22c8 2 8 14 0 22Z" transform="rotate(288)"/>
+  </g>
+
+  <!-- respiros: pontos e gotinhas entre os itens -->
+  <g fill="#FFE7DC" stroke="none">
+    <circle cx="126" cy="134" r="3"/>
+    <circle cx="246" cy="254" r="3"/>
+    <circle cx="366" cy="374" r="3"/>
+    <circle cx="126" cy="378" r="2.4"/>
+    <circle cx="366" cy="134" r="2.4"/>
+    <circle cx="246" cy="22" r="2.4"/>
+    <circle cx="20" cy="200" r="2.4"/>
+  </g>
+  <path d="M244 140c0 0-6 8-6 12a6 6 0 0 0 12 0c0-4-6-12-6-12Z"/>
+  <path d="M28 446c0 0-6 8-6 12a6 6 0 0 0 12 0c0-4-6-12-6-12Z"/>
+</svg>

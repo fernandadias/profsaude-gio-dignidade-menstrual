@@ -1,0 +1,1043 @@
+/* =========================================================
+   Dignidade Menstrual · landing (esqueleto, 28/11/2026)
+   Estrutura de referência: mindmarket.com (só a estrutura).
+   Marca: livro "Dignidade Menstrual: para quem?" (Rede UNIDA, 2024).
+   ========================================================= */
+
+:root {
+  /* Paleta padrão: vibe do e-book "Promoção da Saúde e da Dignidade Menstrual",
+     com outras cores pra não ficar igual ao material do Ministério.
+     Papéis, não nomes de cor: trocar a paleta é trocar só estes valores. */
+  --c-titulo: #5A1424;          /* vinho: títulos e texto de destaque */
+  --c-escuro: #3E0E19;          /* vinho fundo: texto sobre cores claras */
+  --c-forte: #E2412E;           /* tomate: superfície da abertura */
+  --c-frio-forte: #0E5E58;      /* petróleo: seção do Programa */
+  --c-botao: #C4301F;           /* carmim: botão principal (creme 5,3:1) */
+  --c-botao-hover: #5A1424;
+  --c-botao-texto: #FFF8F0;
+  --c-suave: #F48C7C;           /* goiaba */
+  --c-claro: #FBDCD3;           /* goiaba clarinho */
+  --c-texto-acento: #9A3324;    /* texto secundário de destaque (6,3:1 no creme) */
+  --c-hero-linha1: #FFE1D6;
+  --c-hero-linha2: #FFF8F0;
+  --c-hero-sub: #FFF1E6;
+  --c-programa-titulo: #FFF8F0;
+  --c-programa-texto: #CFEDE5;
+  --c-marinho: #1E2A5A;         /* azul-marinho: marca-texto, listras e as ações do menu (creme 12:1) */
+  --c-listras: var(--c-marinho);
+  --c-marca: var(--c-marinho);
+  --c-marca-claro: #C4CEF4;      /* a mesma caneta no texto corrido: azul-claro sob letra escura (vinho 9:1) */
+  --c-menu-acao: var(--c-marinho);
+  --c-menu-acao-hover: #2E3F7E;
+  --c-menu-acao-texto: #FFF8F0;
+  --c-destaque: #8FD6C4;        /* verde-água */
+  --c-destaque-hover: #7ACBB6;
+  --c-destaque-claro: #DDF2EC;
+  --c-sangue: #C4301F;          /* fase da menstruação e avisos */
+  --c-hachura: rgba(196, 48, 31, .1);
+  --fase-folicular: #8FD6C4;
+  --fase-ovulacao: #F2B533;     /* mostarda */
+  --fase-lutea: #8FA3E0;        /* azul-pervinca: longe do salmão da linha do caminho */
+  --fase-menstruacao: #6E1630;  /* bordô: ainda é sangue, e não some no rosa da linha */
+  --pilha-1: #8FD6C4;
+  --pilha-2: #F2B533;
+  --pilha-3: #FFFDF9;
+  --pilha-4: #F48C7C;
+  --abertura-brilho: radial-gradient(60% 70% at 12% 18%, rgba(255, 176, 150, .55), transparent 62%),
+                     radial-gradient(55% 65% at 92% 88%, rgba(140, 18, 30, .45), transparent 62%);
+  --programa-brilho: radial-gradient(60% 60% at 88% 12%, rgba(143, 214, 196, .28), transparent 60%);
+  --granulado: .42;
+  --padrao-opacidade: .22;
+  --textura-opacidade: .7;
+
+  --fundo: #F7ECDD;             /* creme */
+  --branco: #FFFDF9;
+  --tinta: #2B1A1C;
+  --tinta-suave: #6B4F50;
+  --linha: rgba(90, 20, 36, .14);
+  --caminho: #F7C1B5;
+  --sombra: 90, 20, 36;
+
+  --display: "Antonio", "Arial Narrow", sans-serif;
+  --texto: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  --mono: "Kode Mono", ui-monospace, monospace;
+
+  --largura: 1220px;
+  --lateral: 24px;
+  --raio: 16px;
+  --raio-grande: 48px;
+  --saida: cubic-bezier(.16, 1, .3, 1);
+}
+
+/* Paleta anterior, do livro da Rede UNIDA: <html data-paleta="livro"> */
+:root[data-paleta="livro"] {
+  --c-titulo: #512B7D; --c-escuro: #3B1E5E; --c-forte: #512B7D; --c-frio-forte: #512B7D;
+  --c-botao: #512B7D; --c-botao-hover: #3B1E5E; --c-botao-texto: #FFFFFF;
+  --c-suave: #AE9DBE; --c-claro: #E7DFEF; --c-texto-acento: #6E5191;
+  --c-hero-linha1: #BCAED0; --c-hero-linha2: #FFFFFF; --c-hero-sub: #E7DFEF;
+  --c-programa-titulo: #FFFFFF; --c-programa-texto: #E7DFEF;
+  --c-destaque: #BFE3C6; --c-destaque-hover: #ADDAB6; --c-destaque-claro: #E6F3E6;
+  --c-sangue: #C0323C; --c-hachura: rgba(192, 50, 60, .1);
+  --fase-folicular: #BFE3C6; --fase-ovulacao: #F0904A; --fase-lutea: #F3C846; --fase-menstruacao: #C0323C;
+  --pilha-1: #BFE3C6; --pilha-2: #E7DFEF; --pilha-3: #FFFFFF; --pilha-4: #AE9DBE;
+  --abertura-brilho: none; --programa-brilho: none; --granulado: 0; --padrao-opacidade: .14; --textura-opacidade: 0;
+  --fundo: #F5F2F8; --branco: #FFFFFF; --tinta: #2A2233; --tinta-suave: #5B5266;
+  --linha: rgba(81, 43, 125, .14); --caminho: #DE5B61;   /* vermelho: separa o caminho do roxo da página */ --sombra: 59, 30, 94;
+  --c-listras: #BFE3C6; --c-marca: #3B1E5E; --c-marca-claro: #DCCFEF; --c-menu-acao: #512B7D; --c-menu-acao-hover: #3B1E5E; --c-menu-acao-texto: #FFFFFF;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; scrollbar-color: var(--c-suave) var(--fundo); scrollbar-width: thin; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: 400 18px/1.6 var(--texto);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  caret-color: var(--c-titulo);
+  accent-color: var(--c-titulo);
+}
+img { max-width: 100%; display: block; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--c-titulo); text-underline-offset: .2em; text-decoration-thickness: 1.5px; }
+sup a { font-weight: 700; text-decoration: none; padding: 0 2px; }
+sup a:hover, sup a:focus-visible { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--c-titulo); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--c-destaque); color: var(--c-escuro); }
+::-webkit-scrollbar { width: 11px; }
+::-webkit-scrollbar-track { background: var(--fundo); }
+::-webkit-scrollbar-thumb { background: var(--c-suave); border-radius: 11px; border: 3px solid var(--fundo); }
+
+/* Lenis (rolagem suave) */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+.container { width: min(var(--largura), 100% - 2 * var(--lateral)); margin-inline: auto; position: relative; }
+
+.pular { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--branco); padding: 8px 16px; border-radius: 8px; }
+.pular:focus { left: 16px; }
+
+/* ---------- Cursor: seta arredondada vermelha; no que é clicável, a mesma seta mais escura ----------
+   PNG em 1x e 2x (nítido em tela retina e aceito em todos os navegadores); a ponta da seta é o ponto 5 4 */
+html {
+  cursor: url("imagens/cursor/seta.png") 5 4, auto;
+  cursor: -webkit-image-set(url("imagens/cursor/seta.png") 1x, url("imagens/cursor/seta@2x.png") 2x) 5 4, auto;
+  cursor: image-set(url("imagens/cursor/seta.png") 1x, url("imagens/cursor/seta@2x.png") 2x) 5 4, auto;
+}
+a, button, summary, label, [role="tab"], [role="button"], .roda__fatia {
+  cursor: url("imagens/cursor/seta-clique.png") 5 4, pointer;
+  cursor: -webkit-image-set(url("imagens/cursor/seta-clique.png") 1x, url("imagens/cursor/seta-clique@2x.png") 2x) 5 4, pointer;
+  cursor: image-set(url("imagens/cursor/seta-clique.png") 1x, url("imagens/cursor/seta-clique@2x.png") 2x) 5 4, pointer;
+}
+
+/* gotinhas que caem da seta no clique (o JS cria e tira) */
+.gota-clique { position: fixed; z-index: 9999; pointer-events: none; aspect-ratio: 12 / 21; }
+.gota-clique svg { display: block; width: 100%; height: 100%; overflow: visible; fill: #D7444C; stroke: #FFFFFF; stroke-width: 1.6; stroke-linejoin: round; paint-order: stroke; }
+
+/* ---------- Botões (o padrão do MindMarket: rótulo + círculo) ---------- */
+.botao {
+  display: inline-flex; align-items: center; gap: 18px;
+  padding: 10px 10px 10px 22px; border-radius: 10px;
+  font: 600 17px/1 var(--texto); text-decoration: none;
+  transition: background-color .2s var(--saida);
+}
+.botao__circulo {
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
+  background: var(--branco); color: var(--c-titulo); font-size: 15px; flex: none;
+  transition: transform .3s var(--saida), background-color .2s var(--saida);
+}
+/* o ícone fica parado no hover (mexer desalinhava o círculo); o hover é só a cor */
+.botao:active .botao__circulo { transform: scale(.92); transition-duration: .1s; }
+.botao--roxo { background: var(--c-botao); color: var(--c-botao-texto); }
+.botao--roxo:hover { background: var(--c-botao-hover); }
+.botao--claro { background: var(--branco); color: var(--c-titulo); }
+.botao--claro:hover { background: var(--c-claro); }
+.botao--claro .botao__circulo { background: var(--c-claro); }
+.botao--claro:hover .botao__circulo { background: var(--branco); }
+.botao--menta { background: var(--c-destaque); color: var(--c-escuro); }
+.botao--menta:hover { background: var(--c-destaque-hover); }
+.botao--pdf { background: var(--branco); color: var(--c-titulo); }
+.botao--pdf .botao__circulo { background: var(--c-menu-acao); color: var(--c-menu-acao-texto); transition: transform .3s var(--saida), background-color .2s var(--saida); }
+.botao--pdf:hover .botao__circulo { background: var(--c-menu-acao-hover); }
+
+/* ---------- Menu flutuante ---------- */
+.menu {
+  position: fixed; inset: 16px 0 auto; z-index: 50;
+  width: min(var(--largura), 100% - 2 * var(--lateral)); margin-inline: auto;
+  display: flex; gap: 12px; align-items: stretch;
+}
+.menu__barra {
+  flex: 1; display: flex; align-items: center; gap: 16px;
+  background: var(--branco); border-radius: 12px; padding: 10px 10px 10px 20px;
+  box-shadow: 0 6px 20px rgba(var(--sombra), .06);
+}
+.menu__marca { font: 700 24px/1 var(--display); text-transform: uppercase; letter-spacing: .01em; text-decoration: none; color: var(--c-texto-acento); }
+.menu__marca span { color: var(--c-titulo); }
+.menu__progresso { margin: 0 0 0 auto; font: 600 14px/1 var(--texto); color: var(--tinta-suave); font-variant-numeric: tabular-nums; }
+.menu__progresso b { display: inline-block; color: var(--c-titulo); min-width: 1.1em; text-align: center; }
+.menu__sumario {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 10px;
+  border: 0; border-radius: 999px; background: var(--c-menu-acao); color: var(--c-menu-acao-texto);
+  font: 600 16px/1 var(--texto); padding: 12px 18px;
+  transition: background-color .2s var(--saida);
+}
+.menu__sumario:hover, .menu__sumario[aria-expanded="true"] { background: var(--c-menu-acao-hover); }
+.menu__progresso:not([hidden]) + .menu__sumario { margin-left: 0; }
+.menu__pdf { border-radius: 12px; box-shadow: 0 6px 20px rgba(var(--sombra), .06); }
+/* o fundo (com a sombra) é uma camada própria: ela cresce a partir do botão
+   e a sombra acompanha, sem recorte cortando a sombra no meio do caminho */
+.sumario {
+  position: absolute; top: calc(100% + 10px); right: 0; width: min(440px, 100%);
+  padding: 20px 24px;
+}
+.sumario__fundo {
+  position: absolute; inset: 0; border-radius: var(--raio); background: var(--branco);
+  box-shadow: 0 18px 40px rgba(var(--sombra), .16); transform-origin: 50% 0;
+}
+.sumario ol, .sumario ul { position: relative; list-style: none; margin: 0; padding: 0; }
+.sumario ul { border-top: 1px solid var(--linha); margin-top: 12px; padding-top: 12px; }
+.sumario a { display: flex; gap: 12px; padding: 7px 0; text-decoration: none; color: var(--tinta); font-weight: 600; transition: color .2s var(--saida); }
+.sumario a:hover { color: var(--c-titulo); }
+.sumario b { font: 700 16px/1.4 var(--display); color: var(--c-texto-acento); width: 22px; font-variant-numeric: tabular-nums; }
+
+/* ---------- Abertura ---------- */
+/* Camadas, de trás pra frente: vermelho + brilho, padrão de itens, textura de impressão,
+   grão (.granulado), listras, textos e o grupo. Tudo o que entra na abertura é CSS:
+   anima mesmo se o GSAP demorar a chegar pela rede. */
+.abertura {
+  position: relative; isolation: isolate; overflow: hidden;
+  background-color: var(--c-forte); background-image: var(--abertura-brilho); color: var(--c-hero-linha2);
+  min-height: 100svh; padding: 124px var(--lateral) 0;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.abertura__fundo { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+/* o padrão some atrás do título e do subtítulo e aparece nas bordas */
+.abertura__padrao {
+  position: absolute; inset: 0; overflow: hidden; opacity: var(--padrao-opacidade);
+  -webkit-mask-image: radial-gradient(ellipse 50% 34% at 50% 34%, transparent 45%, #000 100%);
+          mask-image: radial-gradient(ellipse 50% 34% at 50% 34%, transparent 45%, #000 100%);
+}
+.abertura__padrao span {
+  --ladrilho: 480px;
+  position: absolute; inset: calc(var(--ladrilho) * -1);
+  background: url("imagens/padrao-abertura.svg") 0 0 / var(--ladrilho) var(--ladrilho) repeat;
+  animation: padrao-deriva 120s linear infinite;
+}
+/* anda um ladrilho inteiro na diagonal e recomeça sem emenda */
+@keyframes padrao-deriva { to { transform: translate3d(var(--ladrilho), calc(var(--ladrilho) * -1), 0); } }
+.abertura__textura {
+  position: absolute; inset: 0; opacity: var(--textura-opacidade); mix-blend-mode: soft-light;
+  background: url("imagens/textura-abertura.svg") 0 0 / 720px 720px repeat;
+}
+
+.abertura__titulo {
+  position: relative; z-index: 2;
+  font: 700 clamp(64px, min(13vw, 20vh), 196px)/.88 var(--display); text-transform: uppercase; letter-spacing: -.005em;
+  display: flex; flex-direction: column; align-items: center;
+}
+/* a máscara da entrada tem folga em cima, embaixo e dos lados: nada do desenho da letra é cortado */
+.abertura__titulo .linha { display: block; overflow: hidden; padding: .1em .06em .14em; margin: -.08em -.06em -.12em; }
+.abertura__titulo .linha--fina { color: var(--c-hero-linha1); font-weight: 400; }
+.letra {
+  display: inline-block; transform-origin: 0 100%;
+  animation: letra-sobe 1.05s var(--saida) both; animation-delay: calc(140ms + var(--i) * 36ms);
+}
+@keyframes letra-sobe { from { transform: translateY(1.15em) rotate(7deg); } }
+/* as letras com gota, como no logo do livro: o "I" de DIGNIDADE vira haste e gota; o "N" de
+   MENSTRUAL perde o pé da haste esquerda e a gota cai no recorte. Medidas da Antonio em em:
+   a caixa da letra tem .88em, o topo da maiúscula fica a .089em e a base a .948em do topo da caixa;
+   a haste termina a 72% da altura da maiúscula (.707em) e a gota vai de .750em a .957em. */
+.letra--gota { position: relative; }
+.letra__haste { display: inline-block; }
+.letra--gota-i .letra__haste { clip-path: inset(-20% -20% calc(100% - .707em) -20%); }
+.letra--gota-n .letra__haste { clip-path: polygon(-20% -20%, 120% -20%, 120% 130%, .23em 130%, .23em .707em, -20% .707em); }
+.gota-letra { position: absolute; top: .750em; height: .207em; fill: currentColor; overflow: visible; }
+.letra--gota-i .gota-letra { left: .064em; width: .112em; }
+.letra--gota-n .gota-letra { left: .064em; width: .120em; }
+/* o furo do A vira gota, como no logo: um preenchimento na cor da letra cobre o triângulo do furo
+   e deixa vazada só a gota (ponta no vértice, fundo redondo na barra). Medido na Antonio:
+   fina, furo de .248em a .701em do topo e .153em a .286em da esquerda; forte, .258em a .689em e .170em a .283em */
+.letra--furo { position: relative; }
+.furo-gota { position: absolute; fill: currentColor; overflow: visible; }
+.letra--furo-fina .furo-gota { left: .150em; top: .245em; width: .139em; height: .459em; }
+.letra--furo-forte .furo-gota { left: .167em; top: .255em; width: .119em; height: .437em; }
+
+.abertura__sub {
+  position: relative; z-index: 2;
+  max-width: 640px; margin-top: 28px; font: 700 clamp(19px, 2vw, 24px)/1.35 var(--texto); color: var(--c-hero-sub);
+} /* 700 e 19px ou mais: texto grande, pede 3:1 e tem 3,8:1 no tomate */
+.palavra { display: inline-block; animation: palavra-entra .8s var(--saida) both; animation-delay: calc(640ms + var(--i) * 26ms); }
+@keyframes palavra-entra { from { opacity: 0; transform: translateY(.55em); filter: blur(5px); } }
+/* marca-texto: a caneta passa depois que as palavras assentam. Com o recorte padrão
+   (box-decoration-break: slice) o fundo corre como uma faixa só: termina a primeira linha
+   e continua na segunda, como a mão faria. As pontas inclinadas são o bico da caneta. */
+.marca {
+  --tinta-marca: color-mix(in srgb, var(--c-marca) 93%, transparent);
+  padding: 0 .24em; margin: 0 -.24em; border-radius: .2em .5em .35em .25em;
+  /* faixa baixa, do meio das letras até um pouco abaixo da base, como a mão passa a caneta */
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, .09), transparent 35%, transparent 70%, rgba(0, 0, 0, .2)),
+    linear-gradient(104deg, transparent 0 .4%, var(--tinta-marca) 1.6% 98.2%, transparent 99.6%);
+  background-repeat: no-repeat;
+  background-position: 0 72%;
+  background-size: 0% 58%;
+}
+.abertura .marca { animation: marca-texto 1s cubic-bezier(.6, 0, .25, 1) 1.35s forwards; }
+@keyframes marca-texto { to { background-size: 100% 58%; } }
+/* no texto corrido (fundo claro, letra escura) a mesma caneta vira tinta translúcida,
+   como marca-texto de verdade no papel; passa quando o parágrafo já está na tela */
+.marca--texto {
+  --tinta-marca: var(--c-marca-claro);
+  padding: 0 .16em; margin: 0 -.16em; background-position: 0 80%; background-size: 0% 64%;
+}
+.marca--texto.is-marcada { animation: marca-texto-b 1.15s cubic-bezier(.6, 0, .25, 1) .3s forwards; }
+@keyframes marca-texto-b { to { background-size: 100% 64%; } }
+
+.listras {
+  position: absolute; z-index: 1; width: 210px; height: 96px; opacity: .9;
+  background: repeating-linear-gradient(135deg, var(--c-listras) 0 10px, transparent 10px 22px);
+  animation: listras-entra 1.1s var(--saida) .1s both;
+}
+.listras--a { top: 150px; left: 0; --de: -100%; }
+.listras--b { bottom: 120px; right: 0; --de: 100%; animation-delay: .2s; }
+@keyframes listras-entra { from { transform: translateX(var(--de)); } }
+
+/* O grupo: uma camada por pessoa. Cada uma entra de baixo, em sequência, e depois fica
+   respirando (scale), balançando (rotate) e piscando, cada qual no seu ritmo.
+   As três propriedades são separadas, então as animações não brigam entre si
+   nem com o parallax do GSAP (que mexe no transform do grupo inteiro). */
+.abertura__grupo {
+  position: relative; z-index: 2; flex: none;
+  width: min(860px, 100%); aspect-ratio: 2752 / 1536;
+  /* o quadro tem ~10% da largura vazio acima das cabeças: sobe esse vão para as pessoas
+     chegarem mais cedo na primeira tela */
+  margin-top: calc(40px - min(86px, 10vw)); pointer-events: none;
+}
+/* tela alta: a sobra se divide acima do título e entre o subtítulo e o grupo, então o grupo
+   sempre encosta no fim da abertura (onde a folha creme cobre o corte das figuras) e cresce um pouco */
+@media (min-width: 900px) {
+  .abertura__titulo { margin-top: auto; }
+  .abertura__sub { margin-bottom: auto; }
+  .abertura__grupo { width: min(100%, 1180px, max(860px, (100svh - 600px) * 1.6)); }
+}
+.pessoa {
+  position: absolute; left: var(--x); top: var(--y); width: var(--w);
+  transform-origin: 50% 100%;
+  animation:
+    pessoa-entra 1.25s var(--saida) both,
+    respira var(--r, 3.6s) ease-in-out var(--rd, 0s) infinite alternate,
+    balanca var(--b, 5.2s) ease-in-out var(--bd, 0s) infinite alternate;
+  animation-delay: calc(.55s + var(--e, 0) * 90ms), var(--rd, 0s), var(--bd, 0s);
+}
+.pessoa img { display: block; width: 100%; height: auto; max-width: none; }
+@keyframes pessoa-entra { from { translate: 0 90px; opacity: 0; } }
+@keyframes respira { from { scale: 1 1; } to { scale: 1.004 1.014; } }
+@keyframes balanca { from { rotate: var(--b0, -.5deg); } to { rotate: var(--b1, .55deg); } }
+/* ritmo próprio de cada uma (e a ordem em que entram: do centro pra fora) */
+.pessoa--1 { --e: 4; --r: 3.4s; --rd: -1.2s; --b: 5.6s; --bd: -2.1s; }
+.pessoa--2 { --e: 2; --r: 3.1s; --rd: -0.4s; --b: 4.4s; --bd: -3.3s; --b0: .45deg; --b1: -.7deg; }
+.pessoa--3 { --e: 0; --r: 3.9s; --rd: -2.6s; --b: 6.1s; --bd: -1.0s; --b0: -.35deg; --b1: .35deg; }
+.pessoa--4 { --e: 1; --r: 3.5s; --rd: -1.8s; --b: 5.0s; --bd: -4.0s; --b0: .5deg; --b1: -.45deg; }
+.pessoa--5 { --e: 3; --r: 3.2s; --rd: -0.9s; --b: 4.7s; --bd: -0.6s; }
+.pessoa--6 { --e: 5; --r: 4.2s; --rd: -3.1s; --b: 6.4s; --bd: -2.7s; --b0: .3deg; --b1: -.4deg; }
+/* piscada: uma pálpebra da cor da pele desce sobre cada olho e deixa o traço do olho fechado.
+   Os dois olhos da mesma pessoa piscam juntos; cada pessoa tem o seu ciclo. */
+.palpebra {
+  position: absolute; left: var(--px); top: var(--py); width: var(--pw); height: var(--ph);
+  background: var(--pele); border-radius: 50%; border-bottom: 1.5px solid var(--olho);
+  transform: scaleY(0); transform-origin: 50% 0;
+  animation: pisca var(--pisca, 5s) linear var(--pd, 0s) infinite;
+}
+@keyframes pisca {
+  0%, 93.5% { transform: scaleY(0); }
+  95.5%, 96.5% { transform: scaleY(1); }
+  100% { transform: scaleY(0); }
+}
+/* a agente de boné às vezes pisca duas vezes */
+.pessoa--2 .palpebra { animation-name: pisca-dupla; }
+@keyframes pisca-dupla {
+  0%, 88% { transform: scaleY(0); }
+  89.8%, 90.6% { transform: scaleY(1); }
+  92.6%, 94.4% { transform: scaleY(0); }
+  96.2%, 97% { transform: scaleY(1); }
+  100% { transform: scaleY(0); }
+}
+
+/* fora da tela o loop para (o JS liga essa classe) */
+.abertura.is-fora .pessoa, .abertura.is-fora .palpebra, .abertura.is-fora .abertura__padrao span { animation-play-state: paused; }
+
+/* grão de impressão (vibe do e-book): por cima do fundo e do padrão, embaixo do conteúdo */
+.granulado::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0;
+  opacity: var(--granulado); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
+}
+
+/* na abertura o grão fica por cima do padrão e da textura */
+.abertura.granulado::before { z-index: 1; }
+
+/* textos que entram com a rolagem (o JS quebra em palavras; sem JS, nada disso existe) */
+.mascara { display: inline-block; overflow: hidden; vertical-align: top; padding: .45em .05em .3em; margin: -.45em -.05em -.3em; } /* folga: o acento do Antonio sobe ~.35em acima da linha */
+.mascara > span, .nevoa > span { display: inline-block; transform-origin: 0 100%; }
+/* no celular a introdução já aparece embaixo da abertura: espera o JS (no máximo 1,5 s) */
+.js-espera .intro__texto, .js-espera .intro__autoria, .js-espera .intro__acoes { opacity: 0; }
+
+.sr { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Introdução (bloco claro de cantos arredondados) ---------- */
+.intro {
+  position: relative; z-index: 2; background: var(--fundo);
+  border-radius: var(--raio-grande) var(--raio-grande) 0 0; margin-top: -56px;
+  padding: 140px 0 40px;
+}
+.intro__grade { display: block; }
+.intro__principal { max-width: 860px; }
+.intro__texto { font: 600 clamp(22px, 2.3vw, 31px)/1.3 var(--texto); letter-spacing: -.01em; margin: 0; color: var(--tinta); }
+.intro__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px; }   /* os botões ficam presos ao texto */
+.intro__autoria { max-width: 62ch; margin: 40px 0 0; padding-top: 24px; border-top: 1px solid var(--linha); font: 400 18px/1.55 var(--texto); color: var(--tinta-suave); }
+.intro__autoria b { font-weight: 700; color: var(--tinta); }
+
+/* ---------- O caminho ---------- */
+.caminho { position: relative; padding: 170px 0 200px; overflow-x: clip; }
+.caminho__svg { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: visible; }
+/* ilustrações de apoio: a do fundo fica atrás do caminho e dos cards, clara e lenta; a da frente
+   passa pelas bordas, maior e mais rápida, sem chegar no texto. O JS prende cada uma à sua parada. */
+.apoio { position: absolute; inset: 0; pointer-events: none; }
+.apoio--fundo { z-index: 0; }
+.apoio--frente { z-index: 4; }
+.apoio__peca {
+  position: absolute; top: var(--y); left: calc(50% + var(--dx)); width: var(--t); height: auto; max-width: none;
+  rotate: var(--r, 0deg); scale: var(--e, 1) 1; will-change: transform;
+}
+/* fundo: a peça vira um fantasma no tom do caminho (preenchimento claro e o traço, rosados), já
+   pintado na imagem: a forma continua legível sem competir com o texto */
+.caminho__linha, .caminho__anel { fill: none; stroke: var(--caminho); stroke-linecap: round; stroke-linejoin: round; }
+/* o contorno fica sempre no tamanho cheio; quem cresce ao acender é o miolo */
+.marco__aro { fill: var(--branco); stroke: var(--c-suave); stroke-width: 3; transition: stroke .35s var(--saida); }
+.marco__miolo { fill: var(--c-titulo); opacity: 0; }
+.marco text { font: 700 21px var(--display); fill: var(--c-texto-acento); transition: fill .3s var(--saida); }
+.marco.is-ativo .marco__aro { stroke: var(--c-titulo); }
+.marco.is-ativo .marco__miolo { opacity: 1; }
+.marco.is-ativo text { fill: var(--branco); }
+
+.parada {
+  position: relative; z-index: 1;
+  /* topo, não centro: o card pode crescer (sanfona) sem empurrar a ilustração nem o caminho */
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start;
+  margin-bottom: 200px;
+}
+.parada--esquerda .cartao { grid-column: 1 / span 7; }
+.parada--esquerda .lado { grid-column: 8 / -1; }
+.parada--direita .lado { grid-column: 1 / span 5; grid-row: 1; }
+.parada--direita .cartao { grid-column: 6 / -1; grid-row: 1; }
+.parada--larga .cartao { grid-column: 1 / -1; }
+
+.lado { position: relative; min-height: 200px; display: flex; justify-content: center; }
+.lado--vazio { min-height: 420px; }
+.lado__fixo { position: relative; width: 100%; max-width: 460px; }
+/* a ilustração acompanha a leitura do card e fica presa ao lado dele até a parada acabar */
+@media (min-width: 900px) {
+  .parada .lado--fixa { align-self: stretch; align-items: flex-start; }
+  .parada .lado--fixa > * { position: sticky; top: 104px; }
+}
+
+.cartao { background: var(--branco); border-radius: var(--raio); padding: 56px 52px 48px; }
+.cartao > :last-child { margin-bottom: 0; }
+.cartao__titulo { font: 700 clamp(40px, 4.4vw, 58px)/.98 var(--display); text-transform: uppercase; color: var(--c-titulo); margin-bottom: 24px; }
+.cartao__sobretitulo { font-weight: 600; color: var(--tinta-suave); }
+.cartao__topo { display: grid; grid-template-columns: 5fr 6fr; gap: 48px; align-items: end; margin-bottom: 44px; }
+.cartao__topo p { margin: 0; }
+.cartao__topo .cartao__titulo { margin-bottom: 0; }
+
+/* termos e listas sem caixa: linha fina separa, o título carrega o peso */
+.conceitos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; margin: 0; }
+.conceitos div { padding: 20px 0 22px; border-top: 1px solid var(--linha); }
+.conceitos dt { font: 700 23px/1.1 var(--display); text-transform: uppercase; color: var(--c-titulo); margin-bottom: 8px; }
+.conceitos dd { margin: 0; font-size: 16.5px; line-height: 1.55; }
+
+/* Roda do ciclo */
+.lado--roda { min-height: 0; }
+.roda { position: relative; width: min(420px, 100%); aspect-ratio: 1; }
+.roda__svg { width: 100%; height: 100%; overflow: visible; transform-origin: 50% 50%; }
+.roda__fatia { fill: var(--cor); transition: fill .35s var(--saida), transform .45s var(--saida); transform-origin: 200px 200px; }
+/* inativa: o mesmo tom claro da tag (sólido, então a linha do caminho atrás não suja a cor) */
+.roda__fatia.is-inativa { fill: color-mix(in srgb, var(--cor) 30%, var(--branco)); }
+.roda__fatia.is-inativa:hover { fill: color-mix(in srgb, var(--cor) 58%, var(--branco)); }
+.roda__fatia.is-ativa { transform: scale(1.04); }   /* sem contorno: só a cor da fase */
+/* o desenho de cada fase acompanha a fatia (mesma escala, mesma origem) */
+.roda__icone {
+  pointer-events: none; transform-origin: 200px 200px;
+  transition: opacity .35s var(--saida), transform .45s var(--saida);
+}
+.roda__icone.is-inativa { opacity: .6; }
+.roda__icone.is-ativa { transform: scale(1.04); }
+.roda__desenho { transform-box: fill-box; transform-origin: 50% 50%; }
+.roda__desenho.is-pulo { animation: desenho-pulo .6s var(--saida); }
+@keyframes desenho-pulo { 0% { transform: scale(.72) rotate(-10deg); } 55% { transform: scale(1.1) rotate(3deg); } 100% { transform: none; } }
+.roda__centro {
+  position: absolute; inset: 30%; border-radius: 50%; background: var(--branco);
+  display: grid; place-content: center; text-align: center; overflow: hidden;
+}
+.roda__nome { display: block; font: 700 30px/1.05 var(--display); text-transform: uppercase; color: var(--c-titulo); }
+
+.fases { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; }
+.fases button {
+  --cor: var(--c-claro);
+  border: 0; background: color-mix(in srgb, var(--cor) 30%, var(--branco)); color: var(--c-escuro);
+  border-radius: 999px; padding: 11px 18px; font: 600 15px/1 var(--texto);
+  transition: background-color .25s var(--saida), color .25s var(--saida);
+}
+/* as tags têm a cor da fatia: clarinha quando não está escolhida, cheia quando está (como na roda) */
+.fases button[data-fase="folicular"] { --cor: var(--fase-folicular); }
+.fases button[data-fase="ovulacao"] { --cor: var(--fase-ovulacao); }
+.fases button[data-fase="lutea"] { --cor: var(--fase-lutea); }
+.fases button[data-fase="menstruacao"] { --cor: var(--fase-menstruacao); }
+.fases button:hover { background: color-mix(in srgb, var(--cor) 58%, var(--branco)); }
+.fases button[aria-selected="true"] { background: var(--cor); color: var(--c-escuro); }
+.fases button[data-fase="menstruacao"][aria-selected="true"] { color: var(--branco); }
+.fases__corpo { border-top: 1px solid var(--linha); padding-top: 20px; }
+.fases__corpo--empilhado { display: grid; }
+.fases__corpo--empilhado .fase { grid-area: 1 / 1; }
+.fase.is-oculta { visibility: hidden; }
+.fase p { margin: 0; }
+
+/* Régua dos 21 a 35 dias */
+.regua { margin: 8px 0 32px; }
+/* anotação à mão, na tinta do marca-texto: as palavras ficam fora do card branco (cada uma
+   passa um pouco por cima da borda) e a seta entra até o meio do período.
+   --borda = recuo do card até a régua; --fora = quanto da palavra fica fora do card
+   (à esquerda, limitado pela margem da tela). */
+.regua { --borda: 52px; --fora: 74px; }
+.regua__notas { position: relative; z-index: 3; height: 58px; }
+.regua__nota { position: absolute; inset: 0; }
+.regua__seta {
+  position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none;
+  fill: none; stroke: var(--c-marinho); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+}
+.regua__seta path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.regua__escrita {
+  position: absolute; top: 4px;
+  font: 600 25px/1 "Caveat", cursive; color: var(--c-marinho); white-space: nowrap;
+}
+/* esquerda: começa fora do card (no máximo até a margem da tela); direita: termina fora dele */
+.regua__nota--curto .regua__escrita {
+  left: calc(-1 * (var(--borda) + min(var(--fora), (100vw - min(var(--largura), 100vw - 2 * var(--lateral))) / 2 - 4px)));
+  transform: rotate(-4deg); transform-origin: 0 100%;
+}
+.regua__nota--longo .regua__escrita {
+  right: calc(-1 * (var(--borda) + var(--fora)));
+  transform: rotate(3deg); transform-origin: 100% 100%;
+}
+.regua__trilho { position: relative; height: 56px; padding: 6px; border-radius: 10px; background: var(--fundo); overflow: hidden; }
+/* a atenção está nas pontas: muito curto e muito longo em alerta; o comum fica calmo */
+.regua__fora {
+  position: absolute; top: 6px; bottom: 6px; display: flex; align-items: center; justify-content: center; gap: 6px;
+  border-radius: 6px; padding: 0 6px; text-align: center;
+  font: 700 13px/1.1 var(--texto); color: var(--branco);
+  background-color: var(--c-sangue);
+  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, .13) 0 6px, transparent 6px 14px);
+}
+.regua__fora--curto { left: 6px; width: calc(20% - 9px); transform-origin: 100% 50%; }
+.regua__fora--longo { right: 6px; width: calc(33.333% - 9px); transform-origin: 0 50%; }
+.regua__faixa {
+  position: absolute; top: 6px; bottom: 6px; left: 20%; width: 46.667%; border-radius: 6px;
+  background: var(--branco); box-shadow: inset 0 0 0 1.5px var(--linha);
+  display: flex; justify-content: space-between; align-items: center; padding: 0 14px;
+}
+.regua__faixa b { font: 700 30px/1 var(--display); color: var(--c-titulo); }
+.regua__faixa small { font: 600 12px/1 var(--texto); letter-spacing: .02em; color: var(--tinta-suave); }
+.regua__escala { position: relative; height: 22px; margin-top: 8px; }
+.regua__escala span { position: absolute; transform: translateX(-50%); font: 400 13px/1 var(--texto); color: var(--tinta-suave); font-variant-numeric: tabular-nums; }
+.regua__escala span:nth-child(1) { left: 0; transform: none; }
+.regua__escala span:nth-child(2) { left: 16.667%; }
+.regua__escala span:nth-child(3) { left: 33.333%; }
+.regua__escala span:nth-child(4) { left: 50%; }
+.regua__escala span:nth-child(5) { left: 66.667%; }
+.regua__escala span:nth-child(6) { left: 83.333%; }
+.regua__escala span:nth-child(7) { left: auto; right: 0; transform: none; }
+.regua figcaption { font: 600 13px/1 var(--texto); color: var(--c-texto-acento); }
+
+/* Atenção */
+.alertas { list-style: none; padding: 0; margin: 0 0 28px; }
+.alertas li { display: flex; gap: 14px; padding: 16px 0; border-top: 1px solid var(--linha); font-size: 16.5px; line-height: 1.5; }
+.alertas li:last-child { border-bottom: 1px solid var(--linha); }
+.alertas i { color: var(--c-titulo); font-size: 18px; margin-top: 3px; }
+.alertas b { display: block; color: var(--c-titulo); }
+
+/* Itens corridos */
+.itens { padding-left: 1.1em; margin: 0; display: grid; gap: 14px; }
+.itens li::marker { color: var(--c-suave); }
+.itens b { color: var(--c-titulo); }
+
+/* Sanfonas */
+.sanfonas details { border-bottom: 1px solid var(--linha); }
+.sanfonas details:first-child { border-top: 1px solid var(--linha); }
+.sanfonas summary {
+  list-style: none; padding: 18px 2px;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  font: 700 23px/1 var(--display); text-transform: uppercase; color: var(--c-titulo);
+}
+.sanfonas summary::-webkit-details-marker { display: none; }
+.sanfonas summary::after {
+  content: "\f067"; font: 900 14px "Font Awesome 6 Free"; color: var(--c-titulo);
+  display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--c-claro);
+  transition: transform .4s var(--saida), background-color .25s var(--saida);
+}
+.sanfonas summary:hover::after { background: var(--c-destaque); }
+.sanfonas details[open]:not(.is-fechando) > summary::after { transform: rotate(45deg); }
+.sanfona__corpo { overflow: hidden; }
+.sanfona__corpo p { padding: 0 2px 22px; margin: 0; font-size: 16.5px; }
+
+/* Insumos */
+.insumos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 36px; }
+.insumos li { font-size: 16px; line-height: 1.5; }
+.insumos h3 { font: 700 23px/1.05 var(--display); text-transform: uppercase; color: var(--c-titulo); margin: 18px 0 8px; }
+.insumos p:last-child { margin: 0; }
+.uso { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-weight: 700; font-size: 15px; color: var(--c-titulo); }
+.uso i { color: var(--c-texto-acento); font-size: 14px; }
+
+/* Interseccionalidades */
+.vivencias { list-style: none; padding: 0; margin: 0; border-bottom: 1px solid var(--linha); }
+.vivencias li { padding: 16px 0; border-top: 1px solid var(--linha); }
+.vivencias h3 { font: 700 23px/1.1 var(--display); text-transform: uppercase; color: var(--c-titulo); margin-bottom: 6px; }
+.vivencias p { margin: 0; font-size: 16.5px; line-height: 1.55; }
+
+/* Educação */
+.espacos { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.espacos li { font-size: 16px; line-height: 1.5; }
+.espacos h3 { font: 700 23px/1.05 var(--display); text-transform: uppercase; color: var(--c-titulo); margin: 16px 0 8px; }
+/* faixa de rodapé do próprio card, rente às bordas: não é card dentro de card */
+.temas { margin: 48px -52px -48px; padding: 40px 52px 48px; background: var(--c-destaque-claro); border-radius: 0 0 var(--raio) var(--raio); }
+.temas h3 { font: 700 30px/1.1 var(--display); text-transform: uppercase; color: var(--c-titulo); margin-bottom: 20px; }
+.temas ul { list-style: none; padding: 0; margin: 0; columns: 3 240px; column-gap: 36px; }
+.temas li { display: flex; gap: 10px; break-inside: avoid; margin-bottom: 10px; font-size: 16px; line-height: 1.45; }
+.temas i { color: var(--c-titulo); margin-top: 4px; }
+/* é o último bloco do card: a regra que zera a margem do último filho não pode anular o encaixe na borda */
+.cartao > .temas:last-child { margin-bottom: -48px; }
+
+/* Equipe */
+.equipe { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 40px; }
+.equipe li { display: flex; gap: 18px; align-items: flex-start; font-size: 16px; line-height: 1.5; padding-top: 20px; border-top: 1px solid var(--linha); }
+.equipe h3 { font: 700 22px/1.1 var(--display); text-transform: uppercase; color: var(--c-titulo); margin: 6px 0 4px; }
+.equipe p { margin: 0; }
+
+/* ---------- Chegada: território em camadas ----------
+   Cada camada é uma imagem presa pela base (--base). A largura é a da tela ou a que garante a
+   altura mínima (--alto), o que for maior; o excesso sangra pelos lados. Os morros descem até
+   o pé da seção e a frente termina no petróleo do Programa, então não há costura entre as seções. */
+.chegada { position: relative; height: 800px; margin-top: -120px; overflow: hidden; }
+.camada {
+  position: absolute; left: 50%; bottom: var(--base); max-width: none; height: auto;
+  width: max(100%, calc(var(--alto) * var(--razao))); translate: -50% 0;
+}
+.camada--fundo { --base: 0px; --alto: 720px; }
+.camada--meio { --base: 290px; --alto: 300px; }
+.camada--frente { --base: -2px; --alto: 410px; }
+/* a frente é uma caixa com três planos; a largura dela é a régua das pessoas (cqw) */
+div.camada--frente { aspect-ratio: var(--razao); container-type: inline-size; }
+div.camada--meio { aspect-ratio: var(--razao); }
+/* bandeira: 24 fatias da mesma imagem (fatia fina para a borda não fazer degrau); cada uma sobe e desce com atraso, e o movimento cresce
+   com a distância do mastro (a ponta solta mexe mais). A luz varia junto, como o pano dobrando. */
+.bandeira { position: absolute; left: calc(var(--bx) + .12%); top: calc(var(--by) + .5%); width: 3.4%; aspect-ratio: 10 / 7; display: flex; }
+.bandeira i {
+  flex: 1; height: 100%; margin-right: -.5px;
+  background: url("imagens/territorio/bandeira.svg") no-repeat; background-size: 2400% 100%;
+  background-position: calc(var(--i) * 100% / 23) 0;
+  --amp: calc(var(--i) * .44%);
+}
+.chegada.is-viva .bandeira i { animation: tremula 1.25s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -.055s); }
+@keyframes tremula {
+  from { transform: translateY(calc(var(--amp) * -1)); filter: brightness(1.07); }
+  to { transform: translateY(var(--amp)); filter: brightness(.88); }
+}
+.chegada.is-fora .bandeira i { animation-play-state: paused; }
+/* gente nas janelas: o vão corta a pessoa; a moldura (o mesmo pedaço do desenho, com o vidro
+   transparente) passa na frente, então caixilho, grade, vaso e toldo ficam por cima dela.
+   O braço é a mesma imagem recortada por clip-path e gira no cotovelo. */
+.vao { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); overflow: hidden; }
+.vao__moldura { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.aceno { position: absolute; left: var(--l); bottom: var(--b); height: var(--a); aspect-ratio: var(--ar); }
+.aceno img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.aceno--dir .aceno__corpo { clip-path: polygon(0 0, var(--cx) 0, var(--cx) var(--cy), 100% var(--cy), 100% 100%, 0 100%); }
+.aceno--dir .aceno__braco { clip-path: polygon(var(--cx) 0, 100% 0, 100% calc(var(--cy) + 6%), var(--cx) calc(var(--cy) + 6%)); }
+.aceno--esq .aceno__corpo { clip-path: polygon(var(--cx) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cy), var(--cx) var(--cy)); }
+.aceno--esq .aceno__braco { clip-path: polygon(0 0, var(--cx) 0, var(--cx) calc(var(--cy) + 6%), 0 calc(var(--cy) + 6%)); }
+.aceno__braco { transform-origin: var(--px) calc(var(--cy) + 3%); }
+.chegada.is-viva .aceno__braco { animation: aceno var(--t, 10s) ease-in-out infinite; animation-delay: var(--d, 0s); }
+@keyframes aceno {
+  0%, 74%, 100% { rotate: 0deg; }
+  77% { rotate: -15deg; } 80.5% { rotate: 10deg; } 84% { rotate: -15deg; } 87.5% { rotate: 10deg; } 91% { rotate: -8deg; } 95% { rotate: 0deg; }
+}
+/* porta da UBS: as folhas correm para dentro da parede, alguém da equipe passa atrás do balcão
+   e a porta fecha. O JS escolhe quem passa e quando. */
+.porta { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); overflow: hidden; container-type: size; }
+.porta__dentro { position: absolute; inset: 0; width: 100%; height: 100%; }
+.porta__balcao { position: absolute; left: 0; bottom: 0; width: 100%; height: 43%; }
+.passante { position: absolute; left: 0; bottom: 36%; height: 50%; aspect-ratio: var(--ar); translate: -110% 0; }
+.passante img { display: block; width: 100%; height: 100%; max-width: none; }
+.passante.is-passando { animation: passa 2.9s linear forwards; }
+.passante.is-passando img { animation: passo .42s ease-in-out infinite alternate; }
+@keyframes passa { from { translate: -110% 0; } to { translate: calc(100cqw + 10%) 0; } }
+@keyframes passo { to { translate: 0 -2.5%; } }
+.porta__folha { position: absolute; top: 0; height: 100%; max-width: none; transition: translate .85s cubic-bezier(.45, 0, .2, 1); }
+.porta__folha--esq { left: 0; width: 50.6%; }
+.porta__folha--dir { right: 0; width: 49.5%; }
+.porta.is-aberta .porta__folha--esq { translate: -100% 0; }
+.porta.is-aberta .porta__folha--dir { translate: 100% 0; }
+/* gente na rua: cada grupo é uma caixa na régua da frente (cqw); cada pessoa balança no próprio pé
+   e, de vez em quando, dá um pulinho de quem está falando */
+/* o pé de cada grupo sai da linha do chão das casas (fixa em px, como a camada das casas) menos um
+   recuo na régua das pessoas: em tela larga a frente cresce, mas ninguém sobe para o meio da fachada */
+.rua { position: absolute; inset: 0; pointer-events: none; --chao: 292px; }   /* base das casas (290) + 2 da frente */
+.grupo { position: absolute; left: var(--gx); bottom: calc(var(--chao) - var(--recuo, 4cqw)); height: var(--gh); aspect-ratio: var(--ar); }
+.falante { position: absolute; left: var(--fx); bottom: 0; width: var(--fw); height: 100%; max-width: none; transform-origin: 50% 100%; }
+.chegada.is-viva .falante { animation: balanca var(--t, 5s) ease-in-out infinite var(--d, 0s), fala 3.4s ease-in-out infinite var(--df, 0s); }
+@keyframes balanca { 0%, 100% { rotate: -.7deg; } 50% { rotate: .7deg; } }
+@keyframes fala { 0%, 58%, 100% { translate: 0 0; } 64% { translate: 0 -1.4%; } 70% { translate: 0 0; } 76% { translate: 0 -1%; } 82% { translate: 0 0; } }
+.chegada.is-fora :is(.aceno__braco, .falante, .passante, .passante img) { animation-play-state: paused; }
+.camada__plano { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; max-width: none; }
+.camada__plano--frente { bottom: -13%; z-index: 2; }   /* só a parte de cima das moitas passa do chão */
+
+/* Vento: o plano vira faixas finas (montadas no pagina.js) que se inclinam a partir do chão,
+   cada uma um pouco atrasada em relação à anterior: uma onda de vento passando da esquerda
+   para a direita. A imagem original fica no lugar, invisível, só para dar a medida. */
+.vento > .vento__ref { position: static; display: block; width: 100%; height: auto; visibility: hidden; }
+.vento__faixa {
+  position: absolute; top: 0; bottom: 0; background-repeat: no-repeat;
+  transform-origin: 50% 100%; will-change: transform;
+}
+.chegada.is-viva .vento__faixa { animation: vento var(--vento-t) ease-in-out infinite; animation-delay: var(--atraso); }
+@keyframes vento { 0%, 100% { transform: skewX(var(--vento-a)); } 50% { transform: skewX(var(--vento-b)); } }
+
+/* Pássaros: bem pequenos, lá no fundo, acima dos morros */
+.passaros { position: absolute; inset: 0 0 auto; height: 45%; pointer-events: none; }
+.bando { position: absolute; left: 0; opacity: 0; }
+.bando--a { top: 22%; }
+.bando--b { top: 40%; }
+.bando i { position: absolute; left: var(--dx, 0); top: var(--dy, 0); width: calc(22px * var(--s)); }
+.passaro { display: block; width: 100%; overflow: visible; fill: none; stroke: var(--c-escuro); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; opacity: .72; transform-origin: 50% 70%; }
+.bando.is-voando { animation: voo var(--voo, 19s) linear forwards; }
+.bando.is-voando .passaro { animation: asa .46s ease-in-out infinite; animation-delay: var(--d); }
+.bando--b.is-voando { --voo: 24s; }
+@keyframes voo {
+  0% { opacity: 1; transform: translate(-8vw, 0); }
+  50% { transform: translate(50vw, -14px); }
+  100% { opacity: 1; transform: translate(110vw, 4px); }
+}
+@keyframes asa { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(-.45); } }
+.chegada.is-fora .vento__faixa, .chegada.is-fora .bando, .chegada.is-fora .passaro { animation-play-state: paused; }
+
+
+/* ---------- Programa ---------- */
+.programa {
+  position: relative; z-index: 2; background-color: var(--c-frio-forte); background-image: var(--programa-brilho); color: var(--c-programa-titulo);
+  border-radius: var(--raio-grande) var(--raio-grande) 0 0; margin-top: -48px;
+  padding: 140px var(--lateral) 160px;
+  overflow-x: clip;   /* os cards chegam inclinados: nada passa da largura da tela */
+}
+.programa .container { position: relative; z-index: 1; width: min(var(--largura), 100%); }
+/* o mesmo padrão de itens da abertura, derivando devagar atrás do texto e dos cards */
+.programa__padrao { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; opacity: var(--padrao-opacidade); pointer-events: none; }
+.programa__padrao span {
+  --ladrilho: 480px;
+  position: absolute; inset: calc(var(--ladrilho) * -1);
+  background: url("imagens/padrao-abertura.svg") 0 0 / var(--ladrilho) var(--ladrilho) repeat;
+  animation: padrao-deriva 140s linear infinite;
+}
+.programa__grade { display: grid; grid-template-columns: 5fr 6fr; gap: 64px; align-items: start; }
+.programa__texto { position: sticky; top: 140px; }
+.programa__titulo { font: 700 clamp(56px, 6.6vw, 96px)/.92 var(--display); text-transform: uppercase; color: var(--c-programa-titulo); margin-bottom: 28px; }
+.programa__texto p { color: var(--c-programa-texto); font-size: 19px; margin-bottom: 28px; }
+.pilha { list-style: none; padding: 0; margin: 0; display: grid; gap: 28px; }
+.pilha__cartao {
+  position: sticky; top: calc(130px + var(--i) * 26px);
+  min-height: 360px; border-radius: 24px; padding: 40px 40px 44px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+  color: var(--c-escuro); background: var(--branco); transform-origin: 50% 0;
+}
+.pilha__cartao::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: var(--c-escuro); opacity: var(--escurece, 0);
+}
+.pilha__cartao:nth-child(1) { background: var(--pilha-1); }
+.pilha__cartao:nth-child(2) { background: var(--pilha-2); }
+.pilha__cartao:nth-child(3) { background: var(--pilha-3); }
+.pilha__cartao:nth-child(4) { background: var(--pilha-4); }
+.pilha__cartao:nth-child(4) h3 { color: var(--c-escuro); }   /* título sobre o 4º card: só o escuro passa nas duas paletas */
+.pilha__cartao h3 { font: 700 clamp(30px, 3vw, 40px)/1 var(--display); text-transform: uppercase; color: var(--c-titulo); }
+.pilha__resposta { margin: 0; font: 400 clamp(20px, 1.8vw, 24px)/1.4 var(--texto); color: var(--c-escuro); }
+.pilha__resposta b { font-weight: 700; }
+.pilha__resposta--grande { font: 700 clamp(56px, 6vw, 88px)/.95 var(--display); text-transform: uppercase; color: var(--c-titulo); }
+
+/* ---------- Para saber mais ---------- */
+.saber-mais { padding: 140px 0 80px; }
+.secao__titulo { font: 700 clamp(56px, 6.6vw, 96px)/.92 var(--display); text-transform: uppercase; color: var(--c-titulo); margin-bottom: 48px; }
+.secao__titulo--menor { font-size: clamp(36px, 4vw, 52px); margin-bottom: 24px; }
+.leituras { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; border-bottom: 1px solid var(--linha); }
+.leitura { border-top: 1px solid var(--linha); }
+.leitura a { display: flex; gap: 24px; align-items: center; padding: 24px 0; text-decoration: none; color: var(--tinta); }
+.leitura .ilu--capa, .leitura .capa { flex: none; transition: transform .45s var(--saida); }
+.capa { width: 132px; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px; box-shadow: 0 6px 18px rgba(var(--sombra), .14); }
+.leitura a:hover .ilu--capa, .leitura a:hover .capa { transform: rotate(-2deg) translateY(-4px); }
+.leitura h3 { font: 600 20px/1.3 var(--texto); transition: color .2s var(--saida); }
+.leitura--texto a { padding: 22px 0; }   /* sem capa: a linha fica só com título e fonte */
+.leitura a:hover h3 { color: var(--c-titulo); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .2em; }
+.leitura__fonte { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 15px; color: var(--tinta-suave); }
+.leitura__fonte i { font-size: 12px; color: var(--c-texto-acento); }
+
+/* ---------- Referências ---------- */
+.referencias { padding: 40px 0 120px; }
+.referencias ol { margin: 0; padding-left: 1.4em; display: grid; gap: 10px; font-size: 15px; line-height: 1.5; color: var(--tinta-suave); max-width: 980px; }
+.referencias li { scroll-margin-top: 120px; overflow-wrap: anywhere; transition: background-color .6s var(--saida); }
+.referencias li::marker { color: var(--c-texto-acento); font-weight: 700; }
+.referencias li:target, .referencias li.is-alvo { background: var(--c-destaque-claro); border-radius: 6px; }
+
+/* ---------- Rodapé ---------- */
+.rodape { background: var(--branco); border-radius: var(--raio-grande) var(--raio-grande) 0 0; padding-top: 100px; }
+.rodape__chamada { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px; padding-bottom: 64px; border-bottom: 1px solid var(--linha); }
+.rodape__titulo { font: 700 clamp(56px, 6.6vw, 96px)/.9 var(--display); text-transform: uppercase; color: var(--c-titulo); margin: 0; }
+.rodape__grade { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 48px 0 64px; font-size: 16px; }
+.rodape__rotulo { font: 600 14px/1 var(--texto); color: var(--c-texto-acento); margin: 20px 0 6px; }
+.rodape__rotulo:first-child { margin-top: 0; }
+.rodape__logo { height: 33px; width: auto; margin: 6px 0 18px; }
+.rodape__nome { font: 700 20px/1.25 var(--texto); color: var(--tinta); margin: 0 0 6px; }
+.rodape__pessoa { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+.rodape__pessoa .rodape__nome { margin: 0; }
+.rodape__foto { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; background: var(--c-claro); }
+.rodape__bio { max-width: 52ch; margin: 0; color: var(--tinta-suave); line-height: 1.55; }
+.pendente { color: var(--c-sangue); font-weight: 600; }
+
+.assinatura {
+  border-top: 1px solid var(--linha); padding: 16px var(--lateral);
+  display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+  font: 400 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: rgba(42, 34, 51, .64);
+}
+.assinatura a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: inherit; text-decoration: none; transition: color .2s var(--saida); }
+.assinatura a:hover { color: var(--c-titulo); }
+.assinatura svg { height: 24px; width: auto; }
+
+/* =========================================================
+   Marcadores de ilustração (somem quando a arte entrar)
+   Listras na menta do livro, rótulo com número, nome e medida.
+   ========================================================= */
+.ilu {
+  position: relative; width: 100%; border-radius: 18px;
+  border: 2px dashed rgba(81, 43, 125, .35);
+  background-color: rgba(230, 243, 230, .7);
+  background-image: repeating-linear-gradient(135deg, rgba(191, 227, 198, .75) 0 8px, transparent 8px 20px);
+}
+.ilu__rotulo {
+  position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px);
+  background: var(--branco); color: var(--c-escuro); border-radius: 8px; padding: 7px 10px;
+  font: 600 12.5px/1.3 var(--texto); box-shadow: 0 2px 8px rgba(var(--sombra), .1);
+}
+.ilu__rotulo b { font: 700 13px/1 var(--mono); background: var(--c-titulo); color: var(--branco); border-radius: 4px; padding: 2px 5px; margin-right: 6px; }
+.ilu__rotulo small { display: block; margin-top: 3px; font: 400 11.5px/1.2 var(--mono); color: var(--tinta-suave); }
+.ilu__rotulo .quando { color: var(--c-titulo); font-weight: 600; }
+.ilu__rotulo .quando--depois { color: var(--tinta-suave); }
+body.sem-medidas .ilu__rotulo { display: none; }
+
+.ilu--abertura { width: min(860px, 100%); aspect-ratio: 860 / 480; background-color: rgba(230, 243, 230, .92); }
+.ilu--lado { aspect-ratio: 4 / 5; max-width: 460px; }
+.ilu--alto { aspect-ratio: 3 / 5; max-width: 420px; }
+.ilu--objeto { aspect-ratio: 6 / 5; max-width: 380px; }
+.ilu--forma { position: absolute; left: var(--x); top: var(--y); width: 96px; height: 96px; border-radius: 50%; z-index: 2; }
+.ilu--forma .ilu__rotulo { left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: none; white-space: nowrap; }
+.ilu--insumo { aspect-ratio: 1; max-width: 180px; }
+.ilu--insumo .ilu__rotulo, .ilu--busto .ilu__rotulo { left: 50%; top: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 150px; text-align: center; }
+.ilu--espaco { aspect-ratio: 4 / 3; }
+.ilu--busto { width: 120px; flex: none; aspect-ratio: 1; border-radius: 50%; }
+.ilu--busto .ilu__rotulo { font-size: 11px; max-width: 110px; padding: 5px 7px; }
+.ilu--capa { width: 132px; aspect-ratio: 3 / 4; border-radius: 10px; background-color: var(--c-claro); }
+.ilu--capa .ilu__rotulo { left: 8px; top: 8px; max-width: calc(100% - 16px); font-size: 11px; padding: 5px 7px; }
+
+/* ---------- Cena animada da parada 3 (Quando aprofundar a atenção) ----------
+   A médica respira, balança e pisca (as mesmas animações do grupo da abertura); escreve,
+   levanta a cabeça para olhar o texto ao lado e volta a escrever (o papel da prancheta fica
+   virado para ela, então nada aparece escrito do nosso lado); em volta, três selos dos
+   sinais do texto aparecem em sequência e ficam flutuando.
+   Tudo em CSS; o JS só avisa quando a cena entra na tela (e pausa quando sai). */
+.cena-atencao { position: relative; width: 100%; max-width: 460px; container-type: inline-size; }
+.personagem {
+  position: relative; display: block; transform-origin: 54% 97%;   /* nos pés */
+  --b0: -.4deg; --b1: .45deg;
+  animation: respira 3.9s ease-in-out -1.4s infinite alternate, balanca 5.8s ease-in-out -2.4s infinite alternate;
+}
+/* camadas: cabeças atrás do corpo (a gola cobre o pé do pescoço), mão por cima */
+.personagem__corpo { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
+.personagem__cabeca, .personagem__mao { position: absolute; inset: 0; }
+.personagem__cabeca img, .personagem__mao { display: block; width: 100%; height: auto; }
+.personagem__cabeca { z-index: 0; transform-origin: 53.9% 28.4%; }   /* pivô no queixo: o pescoço não sai do lugar */
+.personagem__mao { z-index: 2; transform-origin: 50.1% 45.1%; }      /* pivô no antebraço */
+/* olhos à parte do desenho: pupila e pálpebra andam juntas */
+.olho { position: absolute; left: var(--ox); top: var(--oy); width: var(--ow); height: var(--oh); }
+.olho__pupila { position: absolute; inset: 0; border-radius: 50%; background: var(--olho); }
+/* um ciclo de 8 s: escreve, levanta a caneta e olha para o texto (os olhos vão para a esquerda
+   e a cabeça inclina um pouco), volta e escreve de novo */
+.cena-atencao.is-visivel .personagem__cabeca { animation: inclina-cabeca 8s ease-in-out infinite; }
+.cena-atencao.is-visivel .olho { animation: olha-texto 8s ease-in-out infinite; }
+.cena-atencao.is-visivel .personagem__mao { animation: escreve-mao 8s ease-in-out infinite; }
+@keyframes inclina-cabeca {
+  0% { rotate: 0deg; } 22% { rotate: .8deg; } 42% { rotate: 0deg; }
+  48%, 68% { rotate: -1.3deg; }
+  75% { rotate: -.2deg; } 88% { rotate: .6deg; } 100% { rotate: 0deg; }
+}
+@keyframes olha-texto {
+  0%, 43% { translate: 0 0; }
+  46.5%, 68.5% { translate: -78% -12%; }
+  72.5%, 100% { translate: 0 0; }
+}
+@keyframes escreve-mao {
+  0% { translate: 0 0; rotate: 0deg; }
+  4% { translate: .25cqw -.1cqw; rotate: -1.4deg; }
+  8% { translate: .5cqw .05cqw; rotate: .5deg; }
+  12% { translate: .8cqw -.1cqw; rotate: -1.2deg; }
+  16% { translate: 1.05cqw .05cqw; rotate: .4deg; }
+  19% { translate: .1cqw .35cqw; rotate: 0deg; }
+  23% { translate: .4cqw .25cqw; rotate: -1.4deg; }
+  27% { translate: .7cqw .4cqw; rotate: .5deg; }
+  31% { translate: .95cqw .25cqw; rotate: -1deg; }
+  35% { translate: 1.15cqw .4cqw; rotate: .3deg; }
+  41%, 72% { translate: .55cqw -.45cqw; rotate: -3deg; }
+  77% { translate: .15cqw 0; rotate: 0deg; }
+  81% { translate: .45cqw -.1cqw; rotate: -1.4deg; }
+  85% { translate: .75cqw .05cqw; rotate: .5deg; }
+  89% { translate: 1cqw -.1cqw; rotate: -1.1deg; }
+  94% { translate: 1.2cqw .05cqw; rotate: .3deg; }
+  100% { translate: 0 0; rotate: 0deg; }
+}
+.selo {
+  position: absolute; left: var(--sx); top: var(--sy); width: 9.5cqw; aspect-ratio: 1; translate: -50% -50%;
+  display: grid; place-items: center; border-radius: 50%;
+  background: var(--branco); color: var(--c-sangue); font-size: 4.2cqw;
+  box-shadow: 0 6px 16px rgba(var(--sombra), .16), inset 0 0 0 2px var(--c-claro);
+}
+.cena-atencao.is-espera .selo { scale: 0; }
+.cena-atencao.is-visivel .selo {
+  animation: selo-entra .7s cubic-bezier(.34, 1.56, .64, 1) calc(.5s + var(--s) * .28s) both,
+             selo-flutua 3.3s ease-in-out calc(1.3s + var(--s) * .45s) infinite alternate;
+}
+@keyframes selo-entra { from { scale: 0; } to { scale: 1; } }
+@keyframes selo-flutua { from { transform: translateY(0); } to { transform: translateY(-7%); } }
+.cena-atencao.is-fora *, .cena-atencao.is-fora { animation-play-state: paused !important; }
+
+/* ilustrações finais: entram no lugar do marcador, com a mesma medida */
+.forma { position: absolute; left: var(--x); top: var(--y); width: 64px; height: auto; z-index: 2; overflow: visible; }
+.arte { display: block; width: 100%; height: auto; }
+.arte--abertura { width: min(860px, 100%); }
+.arte--lado { max-width: 460px; }
+.arte--alto { max-width: 420px; }
+.arte--objeto { max-width: 380px; }
+.arte--cena { border-radius: 18px; aspect-ratio: 1; object-fit: cover; }
+.arte--espaco { border-radius: 16px; aspect-ratio: 4 / 3; object-fit: cover; }
+.arte--insumo { width: 100%; max-width: 180px; aspect-ratio: 1; }
+/* bustos: recorte no círculo, com fundo da paleta; o corte do peito encosta na base */
+.busto {
+  flex: none; width: 120px; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: var(--fundo); display: flex; align-items: flex-end; justify-content: center;
+}
+.arte--busto { width: 94%; height: auto; }
+.arte--busto-cheio { width: 100%; height: 100%; object-fit: cover; }   /* busto que já vem com o fundo pintado */
+.forma--coracao, .forma--ciclo { width: 80px; }
+
+.cenas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; width: 100%; max-width: 480px; }
+.ilu--cena { aspect-ratio: 1; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .letra, .palavra, .listras, .pessoa, .palpebra, .abertura__padrao span, .programa__padrao span, .marca, .roda__desenho.is-pulo,
+  .vento__faixa, .bando, .passaro, .bandeira i, .aceno__braco, .falante, .passante, .passante img,
+  .personagem, .personagem__cabeca, .personagem__mao, .olho, .cena-atencao .selo { animation: none !important; }
+  .cena-atencao .selo { scale: 1 !important; }
+  .marca { background-size: 100% 58%; }
+  .marca--texto { background-size: 100% 64%; }
+  .botao__circulo, .roda__fatia, .roda__icone, .leitura .ilu--capa, .leitura .capa, .sanfonas summary::after,
+  .marco__aro, .marco text { transition-duration: .01s; }
+}
+
+/* =========================================================
+   Tablet e celular: o caminho some (como no MindMarket)
+   e a ilustração sobe para cima do card.
+   ========================================================= */
+@media (max-width: 1080px) {
+  .cartao__topo { grid-template-columns: 1fr; gap: 16px; }
+  .espacos { grid-template-columns: repeat(2, 1fr); }
+  .insumos { grid-template-columns: repeat(2, 1fr); }
+  .leituras { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 899px) {
+  :root { --lateral: 16px; --raio-grande: 32px; }
+  .apoio { display: none; }   /* no celular os cards ocupam a largura: as peças ficariam escondidas e só pesariam */
+  body { font-size: 17px; }
+  .caminho__svg { display: none; }
+  .menu { inset: 10px 0 auto; }
+  .menu__progresso { display: none; }
+  .menu__barra { padding: 8px 8px 8px 16px; }
+  .menu__marca { font-size: 20px; }
+  .menu__sumario span, .menu__pdf span:first-child { display: none; }
+  .menu__sumario { padding: 12px 14px; }
+  .menu__pdf { padding: 6px; }
+  .abertura { min-height: 0; padding: 116px var(--lateral) 0; }
+  .abertura__padrao span { --ladrilho: 360px; }
+  .listras { width: 120px; height: 60px; }
+  .listras--a { top: 78px; width: 100px; height: 36px; } /* em marinho pesa mais: fica acima do título, sem encostar no D */
+  .listras--b { display: none; } /* no celular ela cairia em cima do grupo */
+  .abertura__grupo { margin-top: calc(28px - 10vw); }
+  .intro { margin-top: -32px; padding: 80px 0 72px; }
+  .caminho { padding: 24px 0 80px; }
+  .parada { display: flex; flex-direction: column; gap: 20px; margin-bottom: 72px; }
+  .parada .lado { order: -1; width: 100%; min-height: 0; }
+  .lado--vazio { display: none; }
+  .ilu--forma, .forma { display: none; }
+  .ilu--lado, .ilu--alto, .arte--lado, .arte--alto, .arte--objeto, .cena-atencao { max-width: 340px; }
+  .roda { width: min(340px, 100%); }
+  .cartao { padding: 34px 22px 30px; width: 100%; }
+  .conceitos { grid-template-columns: 1fr; }
+  .regua__trilho { height: 48px; }
+  .regua__fora { font-size: 11px; padding: 0 3px; }
+  .regua__fora i { display: none; }
+  /* no celular sobra pouca margem fora do card: as palavras passam só um pouco da borda */
+  .regua { --borda: 22px; --fora: 12px; }
+  .regua__notas { height: 50px; }
+  .regua__escrita { font-size: 20px; }
+  .regua__faixa b { font-size: 24px; }
+  .insumos { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
+  .ilu--insumo, .arte--insumo { max-width: 120px; }
+  .espacos { grid-template-columns: 1fr; gap: 28px; }
+  .temas, .cartao > .temas:last-child { margin: 36px -22px -30px; padding: 28px 22px 30px; }
+  /* celular: grade de duas colunas, cada profissional em pé (busto em cima, texto embaixo) */
+  .equipe { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+  .equipe li { flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.45; }
+  .equipe h3 { font-size: 20px; margin: 0 0 4px; }
+  .ilu--busto, .busto { width: 84px; }
+  .chegada { height: 420px; margin-top: -40px; }
+  .camada--fundo { --alto: 390px; }
+  .camada--meio { --base: 170px; --alto: 150px; }
+  .camada--frente { --base: 30px; --alto: 220px; }   /* acima da borda arredondada do Programa */
+  .rua { --chao: 140px; }   /* casas a 170, frente a 30 */
+  .programa { padding: 88px var(--lateral) 100px; }
+  .programa__grade { grid-template-columns: 1fr; gap: 40px; }
+  .programa__texto { position: static; }
+  .pilha__cartao { top: calc(90px + var(--i) * 18px); min-height: 300px; padding: 28px 26px 30px; }
+  .saber-mais { padding: 88px 0 48px; }
+  .leitura a { gap: 18px; padding: 20px 0; }
+  .ilu--capa, .capa { width: 96px; }
+  .leitura h3 { font-size: 18px; }
+  .rodape { padding-top: 64px; }
+  .rodape__grade { grid-template-columns: 1fr; gap: 24px; }
+}
+
+@media (max-width: 480px) {
+  .insumos { grid-template-columns: 1fr; }
+  .insumos li { display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; align-items: start; }
+  .insumos li .ilu, .insumos li .arte--insumo { grid-row: span 3; max-width: 96px; }
+  .insumos h3 { margin-top: 0; }
+  .insumos li p:last-child { grid-column: 1 / -1; margin-top: 10px; }
+  .ilu--insumo .ilu__rotulo { font-size: 10px; max-width: 86px; padding: 4px 5px; }
+  .ilu--insumo .ilu__rotulo small { display: none; }
+}

@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="pt-BR" data-paleta="livro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><!-- prévia: tirar na versão final -->
+  <title>Dignidade Menstrual · Guia para a APS</title>
+  <meta name="description" content="Um guia voltado para profissionais de saúde interessados em promover a dignidade menstrual na Atenção Primária à Saúde.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Kode+Mono:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="estilo.css">
+  <script>document.documentElement.classList.add("js-espera");setTimeout(function(){document.documentElement.classList.remove("js-espera")},1500);</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ MENU FLUTUANTE ============ -->
+  <header class="menu">
+    <div class="menu__barra">
+      <a class="menu__marca" href="#topo">Dignidade <span>Menstrual</span></a>
+      <p class="menu__progresso" aria-live="polite" hidden></p>
+      <button class="menu__sumario" type="button" aria-expanded="false" aria-controls="sumario">
+        <i class="fa-solid fa-list" aria-hidden="true"></i><span>Sumário</span>
+      </button>
+    </div>
+    <a class="botao botao--pdf menu__pdf" href="guia-dignidade-menstrual.pdf" download>
+      <span>Baixar PDF</span><span class="botao__circulo"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+    </a>
+    <nav class="sumario" id="sumario" aria-label="Sumário" hidden>
+      <span class="sumario__fundo" aria-hidden="true"></span>
+      <ol>
+        <li><a href="#p-conceitos"><b>1</b> Conceitos importantes</a></li>
+        <li><a href="#p-ciclo"><b>2</b> O ciclo menstrual</a></li>
+        <li><a href="#p-atencao"><b>3</b> Quando aprofundar a atenção</a></li>
+        <li><a href="#p-integralidade"><b>4</b> Integralidade do cuidado</a></li>
+        <li><a href="#p-habitos"><b>5</b> Hábitos de vida</a></li>
+        <li><a href="#p-medicamentos"><b>6</b> Ciclo menstrual e os medicamentos</a></li>
+        <li><a href="#p-insumos"><b>7</b> Acesso a insumos de manejo menstrual</a></li>
+        <li><a href="#p-interseccionalidades"><b>8</b> Interseccionalidades</a></li>
+        <li><a href="#p-educacao"><b>9</b> Como fazer educação em saúde menstrual</a></li>
+        <li><a href="#p-colaborativo"><b>10</b> Como ter um trabalho colaborativo na APS</a></li>
+      </ol>
+      <ul>
+        <li><a href="#programa">Programa Dignidade Menstrual</a></li>
+        <li><a href="#saber-mais">Para saber mais</a></li>
+        <li><a href="#referencias">Referências</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ ABERTURA ============ -->
+    <section class="abertura granulado" id="topo">
+      <div class="abertura__fundo" aria-hidden="true">
+        <div class="abertura__padrao"><span></span></div>
+        <span class="abertura__textura"></span>
+      </div>
+      <span class="listras listras--a" aria-hidden="true"></span>
+      <span class="listras listras--b" aria-hidden="true"></span>
+      <h1 class="abertura__titulo"><span class="sr">Dignidade Menstrual</span><span class="linha linha--fina" aria-hidden="true"><span class="letra" style="--i:0">D</span><span class="letra" style="--i:1">i</span><span class="letra" style="--i:2">g</span><span class="letra" style="--i:3">n</span><span class="letra letra--gota letra--gota-i" style="--i:4"><span class="letra__haste">i</span><svg class="gota-letra" viewBox="0 0 12 21" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M6 0C6 0 0 9.5 0 14.6A6 6 0 0 0 12 14.6C12 9.5 6 0 6 0Z"/></svg></span><span class="letra" style="--i:5">d</span><span class="letra letra--furo letra--furo-fina" style="--i:6">a<svg class="furo-gota" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M-4 104L50 -4L104 104Z M50 1.5L12.5 78C5 89 22 99.5 50 99.5C78 99.5 95 89 87.5 78Z"/></svg></span><span class="letra" style="--i:7">d</span><span class="letra" style="--i:8">e</span></span><span class="linha" aria-hidden="true"><span class="letra" style="--i:11">M</span><span class="letra" style="--i:12">e</span><span class="letra letra--gota letra--gota-n" style="--i:13"><span class="letra__haste">n</span><svg class="gota-letra" viewBox="0 0 12 21" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M6 0C6 0 0 9.5 0 14.6A6 6 0 0 0 12 14.6C12 9.5 6 0 6 0Z"/></svg></span><span class="letra" style="--i:14">s</span><span class="letra" style="--i:15">t</span><span class="letra" style="--i:16">r</span><span class="letra" style="--i:17">u</span><span class="letra letra--furo letra--furo-forte" style="--i:18">a<svg class="furo-gota" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M-4 104L50 -4L104 104Z M50 1.5L12.5 78C5 89 22 99.5 50 99.5C78 99.5 95 89 87.5 78Z"/></svg></span><span class="letra" style="--i:19">l</span></span></h1>
+      <p class="abertura__sub"><span class="sr">Um guia voltado para profissionais de saúde interessados em promover a dignidade menstrual na Atenção Primária à Saúde</span><span aria-hidden="true"><span class="palavra" style="--i:0">Um</span> <span class="palavra" style="--i:1">guia</span> <span class="palavra" style="--i:2">voltado</span> <span class="palavra" style="--i:3">para</span> <span class="palavra" style="--i:4">profissionais</span> <span class="palavra" style="--i:5">de</span> <span class="palavra" style="--i:6">saúde</span> <span class="palavra" style="--i:7">interessados</span> <span class="palavra" style="--i:8">em</span> <span class="palavra" style="--i:9">promover</span> <span class="palavra" style="--i:10">a</span> <span class="marca"><span class="palavra" style="--i:11">dignidade</span> <span class="palavra" style="--i:12">menstrual</span> <span class="palavra" style="--i:13">na</span> <span class="palavra" style="--i:14">Atenção</span> <span class="palavra" style="--i:15">Primária</span> <span class="palavra" style="--i:16">à</span> <span class="palavra" style="--i:17">Saúde</span></span></span></p>
+      <!-- o grupo vem em camadas, uma pessoa por imagem, para cada uma respirar no seu ritmo -->
+      <div class="abertura__grupo" role="img" aria-label="Ilustração: profissionais da Atenção Primária e pessoas da comunidade, de idades e etnias diferentes, lado a lado.">
+        <span class="pessoa pessoa--4" style="--x:49.709%; --y:21.68%; --w:20.058%; --pele:#BE6C49; --olho:#53172B; --pisca:4.7s; --pd:-3.6s"><img src="imagens/grupo/p4-860.webp" srcset="imagens/grupo/p4-860.webp 1x, imagens/grupo/p4-1720.webp 2x" width="172" height="398" alt=""><i class="palpebra" style="--px:35.59%; --py:17.25%; --pw:4.93%; --ph:2.39%"></i><i class="palpebra" style="--px:53.33%; --py:17.21%; --pw:4.93%; --ph:2.39%"></i></span>
+        <span class="pessoa pessoa--1" style="--x:2.907%; --y:19.922%; --w:21.948%; --pele:#824533; --olho:#46182A; --pisca:5.3s; --pd:-1.1s"><img src="imagens/grupo/p1-860.webp" srcset="imagens/grupo/p1-860.webp 1x, imagens/grupo/p1-1720.webp 2x" width="189" height="406" alt=""><i class="palpebra" style="--px:38.36%; --py:17.36%; --pw:5.03%; --ph:2.59%"></i><i class="palpebra" style="--px:55.05%; --py:17.45%; --pw:5.03%; --ph:2.46%"></i></span>
+        <span class="pessoa pessoa--6" style="--x:76.49%; --y:26.562%; --w:23.51%; --pele:#C5744E; --olho:#53162D; --pisca:6.9s; --pd:-4.8s"><img src="imagens/grupo/p6-860.webp" srcset="imagens/grupo/p6-860.webp 1x, imagens/grupo/p6-1720.webp 2x" width="202" height="374" alt=""><i class="palpebra" style="--px:35.99%; --py:13.34%; --pw:4.46%; --ph:2.54%"></i><i class="palpebra" style="--px:51.61%; --py:13.32%; --pw:4.21%; --ph:2.54%"></i></span>
+        <span class="pessoa pessoa--3" style="--x:30.196%; --y:17.969%; --w:26.126%; --pele:#7F4736; --olho:#361925; --pisca:6.2s; --pd:-0.4s"><img src="imagens/grupo/p3-860.webp" srcset="imagens/grupo/p3-860.webp 1x, imagens/grupo/p3-1720.webp 2x" width="225" height="416" alt="" fetchpriority="high"><i class="palpebra" style="--px:40.22%; --py:13.03%; --pw:4.45%; --ph:2.65%"></i><i class="palpebra" style="--px:55.10%; --py:12.96%; --pw:4.23%; --ph:2.77%"></i></span>
+        <span class="pessoa pessoa--2" style="--x:16.352%; --y:25.391%; --w:22.82%; --pele:#C2714E; --olho:#4B1624; --pisca:4.1s; --pd:-2.9s"><img src="imagens/grupo/p2-860.webp" srcset="imagens/grupo/p2-860.webp 1x, imagens/grupo/p2-1720.webp 2x" width="196" height="380" alt=""><i class="palpebra" style="--px:51.02%; --py:15.66%; --pw:4.59%; --ph:2.63%"></i><i class="palpebra" style="--px:66.53%; --py:15.67%; --pw:4.59%; --ph:2.63%"></i></span>
+        <span class="pessoa pessoa--5" style="--x:62.173%; --y:26.237%; --w:24.019%; --pele:#DEA076; --olho:#5C222C; --pisca:5.8s; --pd:-2.2s"><img src="imagens/grupo/p5-860.webp" srcset="imagens/grupo/p5-860.webp 1x, imagens/grupo/p5-1720.webp 2x" width="207" height="376" alt=""><i class="palpebra" style="--px:39.49%; --py:13.01%; --pw:4.12%; --ph:2.66%"></i><i class="palpebra" style="--px:54.82%; --py:12.99%; --pw:4.12%; --ph:2.66%"></i></span>
+      </div>
+    </section>
+
+
+    <!-- ============ INTRODUÇÃO ============ -->
+    <section class="intro">
+      <div class="container intro__grade">
+        <div class="intro__principal">
+          <p class="intro__texto">A Atenção Primária à Saúde tem papel fundamental no atendimento às necessidades das pessoas que menstruam, em convivência com a comunidade, considerando aspectos territoriais e sociais, de forma multiprofissional. Esse guia visa ampliar o olhar e a atenção ao à saúde menstrual das pessoas com útero, cuidando para além da doença.</p>
+          <div class="intro__acoes">
+            <a class="botao botao--roxo" href="#p-conceitos"><span>Começar a jornada</span><span class="botao__circulo"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span></a>
+            <a class="botao botao--claro" href="guia-dignidade-menstrual.pdf" download><span>Baixar o guia em PDF</span><span class="botao__circulo"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></span></a>
+          </div>
+          <p class="intro__autoria">Este guia nasceu da pesquisa de mestrado de <b>Giovanna Brunna da Silva Justino</b> no PROFSAÚDE, o Programa de Pós-Graduação em Saúde da Família, na Universidade Federal de São Paulo (Unifesp), e é o produto técnico-tecnológico desse trabalho, com orientação de <b>Cláudia Fegadolli</b>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ O CAMINHO ============ -->
+    <section class="caminho" aria-label="A jornada, em dez paradas">
+      <!-- ilustrações de apoio: ao fundo (atrás do caminho e dos cards, mais claras e lentas)
+           e na frente (maiores, pelas bordas, mais rápidas). Cada uma fica presa a uma parada. -->
+      <div class="apoio apoio--fundo" aria-hidden="true">
+        <img class="apoio__peca apoio__peca--dir apoio__fantasma" data-ancora="p-conceitos" style="--y:4.75%; --dy:380px; --dx:500px; --t:340px; --r:14deg; --e:1" src="imagens/apoio/gota-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq apoio__fantasma" data-ancora="p-ciclo" style="--y:6.38%; --dy:-250px; --dx:-780px; --t:380px; --r:-10deg; --e:1" src="imagens/apoio/calendario-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq apoio__fantasma" data-ancora="p-atencao" style="--y:22.00%; --dy:760px; --dx:-800px; --t:300px; --r:16deg; --e:1" src="imagens/apoio/coletor-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir apoio__fantasma" data-ancora="p-integralidade" style="--y:31.41%; --dy:380px; --dx:480px; --t:330px; --r:-20deg; --e:1" src="imagens/apoio/absorvente-pano-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq apoio__fantasma" data-ancora="p-habitos" style="--y:34.64%; --dy:-210px; --dx:-90px; --t:280px; --r:8deg; --e:1" src="imagens/apoio/gotas-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq apoio__fantasma" data-ancora="p-medicamentos" style="--y:48.39%; --dy:460px; --dx:-820px; --t:360px; --r:8deg; --e:1" src="imagens/apoio/calendario-mesa-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir apoio__fantasma" data-ancora="p-interseccionalidades" style="--y:68.85%; --dy:620px; --dx:470px; --t:360px; --r:-14deg; --e:-1" src="imagens/apoio/coletor-deitado-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq apoio__fantasma" data-ancora="p-educacao" style="--y:75.31%; --dy:-240px; --dx:-780px; --t:340px; --r:22deg; --e:1" src="imagens/apoio/absorvente-fantasma.webp" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir apoio__fantasma" data-ancora="p-colaborativo" style="--y:92.77%; --dy:560px; --dx:500px; --t:320px; --r:-10deg; --e:-1" src="imagens/apoio/gota-fantasma.webp" alt="" loading="lazy" decoding="async">
+      </div>
+      <svg class="caminho__svg" aria-hidden="true" focusable="false">
+        <path class="caminho__linha"></path>
+        <circle class="caminho__anel"></circle>
+        <g class="caminho__marcos"></g>
+      </svg>
+
+      <div class="container">
+
+        <!-- 1 · CONCEITOS -->
+        <article class="parada parada--esquerda" id="p-conceitos" data-parada="1">
+          <div class="cartao">
+            <h2 class="cartao__titulo">Conceitos importantes</h2>
+            <dl class="conceitos">
+              <div><dt>Saúde menstrual</dt><dd>um estado de completo bem-estar físico, mental e social, e não apenas a ausência de doença ou enfermidade em relação ao ciclo menstrual.</dd></div>
+              <div><dt>Dignidade Menstrual</dt><dd>acesso a informações seguras, serviços de saúde e insumos relacionados aos cuidados menstruais.</dd></div>
+              <div><dt>Justiça Reprodutiva</dt><dd>conceito que enfatiza que para assegurar saúde sexual e reprodutiva equitativa e inclusiva, é preciso ter direitos básicos econômicos, sociais, culturais e ambientais garantidos.</dd></div>
+              <div><dt>Educação em saúde menstrual</dt><dd>acesso à informação sobre o ciclo menstrual de forma ampla (perspectivas biológica, emocional, social e sustentável), enfatizando a pluralidade dos corpos, desmitificando tabus e promovendo consciência corporal como forma de gerenciar sua saúde.</dd></div>
+            </dl>
+          </div>
+          <div class="lado lado--fixa" data-ancora data-ancora-altura=".lado__fixo">
+            <div class="lado__fixo">
+              <img class="arte arte--lado" src="imagens/conceitos-460.webp" srcset="imagens/conceitos-460.webp 460w, imagens/conceitos-920.webp 920w" sizes="(max-width: 899px) 340px, 460px" width="460" height="571" alt="Ilustração: uma enfermeira explica, cercada de balões de fala." loading="lazy">
+              <svg class="forma forma--gota" style="--x:-6%; --y:84%" viewBox="0 0 64 84" aria-hidden="true" focusable="false"><path d="M32 3C32 3 5 39 5 56a27 27 0 0 0 54 0C59 39 32 3 32 3Z" fill="var(--c-forte)"/><ellipse cx="22" cy="54" rx="6" ry="10" fill="var(--c-hero-linha2)" opacity=".45" transform="rotate(-18 22 54)"/></svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 · CICLO -->
+        <article class="parada parada--direita parada--ciclo" id="p-ciclo" data-parada="2">
+          <div class="lado lado--roda" data-ancora data-laco>
+            <div class="roda" aria-hidden="true">
+              <svg class="roda__svg" viewBox="0 0 400 400"></svg>
+              <div class="roda__centro"><b class="roda__nome">Folicular</b></div>
+            </div>
+          </div>
+          <div class="cartao">
+            <h2 class="cartao__titulo">O ciclo menstrual</h2>
+            <p>O ciclo menstrual marca diferentes fases do desenvolvimento humano – da menarca à menopausa. O corpo de quem menstrua vivencia de forma cíclica, <span class="marca marca--texto">um processo contínuo de transformações hormonais, emocionais e físicas</span>, marcados por quatro fases:</p>
+            <div class="fases" role="tablist" aria-label="Fases do ciclo menstrual">
+              <button role="tab" id="aba-folicular" aria-controls="fase-folicular" aria-selected="true" data-fase="folicular">Fase folicular</button>
+              <button role="tab" id="aba-ovulacao" aria-controls="fase-ovulacao" aria-selected="false" tabindex="-1" data-fase="ovulacao">Ovulação</button>
+              <button role="tab" id="aba-lutea" aria-controls="fase-lutea" aria-selected="false" tabindex="-1" data-fase="lutea">Fase lútea</button>
+              <button role="tab" id="aba-menstruacao" aria-controls="fase-menstruacao" aria-selected="false" tabindex="-1" data-fase="menstruacao">Menstruação</button>
+            </div>
+            <div class="fases__corpo">
+            <div class="fase" role="tabpanel" id="fase-folicular" aria-labelledby="aba-folicular">
+              <p>Começa no primeiro dia da menstruação e vai até a ovulação. Durante essa fase, os hormônios ovarianos estão baixos, para amadurecimento dos folículos À medida que os folículos amadurecem, eles começam a produzir estrogênio, causando espessamento e a renovação do endométrio, o que afeta positivamente a capacidade cognitiva, bem como a melhora do humor e da energia;</p>
+            </div>
+            <div class="fase" role="tabpanel" id="fase-ovulacao" aria-labelledby="aba-ovulacao" hidden>
+              <p>Com o aumento dos níveis de estrogênio, durante seu ápice, ocorre a liberação de um óvulo maduro por um dos ovários, ficando disponível para fecundação por até 24 horas;</p>
+            </div>
+            <div class="fase" role="tabpanel" id="fase-lutea" aria-labelledby="aba-lutea" hidden>
+              <p>O folículo rompido se transforma em corpo lúteo, no ovário, que passa a produzir progesterona. Essa, por suas vez, prepara o endométrio para receber um possível embrião, tornando-o mais espesso e vascularizado. Caso não ocorra fecundação, o corpo lúteo se desintegra, levando à queda dos níveis de progesterona e estrogênio, resultando na menstruação. Durante essa fase é comum também que pessoas sintam as alterações físicas e emocionais, como sensibilidade nos seios, inchaço, possíveis alterações de humor ou cansaço;</p>
+            </div>
+            <div class="fase" role="tabpanel" id="fase-menstruacao" aria-labelledby="aba-menstruacao" hidden>
+              <p>A queda hormonal gera a descamação do endométrio que reveste o útero, marcada pelo início do sangramento vermelho vivo, com duração e intensidade variadas.</p>
+            </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 · ATENÇÃO -->
+        <article class="parada parada--esquerda" id="p-atencao" data-parada="3">
+          <div class="cartao">
+            <h2 class="cartao__titulo">Quando aprofundar a atenção</h2>
+            <figure class="regua" aria-label="Duração comum do ciclo menstrual: de 21 a 35 dias. Pede atenção quando é muito curto (menos de 21) ou muito longo (mais de 35).">
+              <!-- anotação à mão: "Aprofundar" fora do card, de cada lado, com a seta cruzando a borda
+                   até o meio do período. As setas são desenhadas pelo pagina.js a partir da posição
+                   real das palavras (a margem fora do card muda com a largura da tela) -->
+              <div class="regua__notas" aria-hidden="true">
+                <span class="regua__nota regua__nota--curto" data-alvo="0.1"><svg class="regua__seta" aria-hidden="true" focusable="false"><path class="regua__haste" pathLength="1"/><path class="regua__ponta" pathLength="1"/></svg><span class="regua__escrita">Aprofundar</span></span>
+                <span class="regua__nota regua__nota--longo" data-alvo="0.8333"><svg class="regua__seta" aria-hidden="true" focusable="false"><path class="regua__haste" pathLength="1"/><path class="regua__ponta" pathLength="1"/></svg><span class="regua__escrita">Aprofundar</span></span>
+              </div>
+              <div class="regua__trilho" aria-hidden="true">
+                <span class="regua__fora regua__fora--curto">muito curto</span>
+                <span class="regua__faixa"><b>21</b><small>comum</small><b>35</b></span>
+                <span class="regua__fora regua__fora--longo">muito longo</span>
+              </div>
+              <div class="regua__escala" aria-hidden="true"><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span></div>
+              <figcaption>dias de ciclo</figcaption>
+            </figure>
+            <p>É comum que os ciclos menstruais durem de 21 a 35 dias. Deve-se aprofundar a atenção se esse ciclo for muito longo ou muito curto, assim como se existirem <span class="marca marca--texto">cólicas intensas ou fluxo menstrual excessivo</span>, pois pode haver algum transtorno menstrual:</p>
+            <ul class="alertas">
+              <li><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><div><b>Sangramento uterino aumentado</b> associado a miomatose, adenomiose, coagulopatias, uso de Diu de cobre, climatério, endometriose;</div></li>
+              <li><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><div><b>Sangramento irregular</b> associado aos primeiros anos após menarca, climatério, Síndrome Ovariana Metabólica Poliendócrina (SOMP), hipotireoidismo e hiperprolactinemia;</div></li>
+              <li><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><div><b>Sangramento intermenstrual</b> associado ao uso de métodos contraceptivos hormonais, patologias cervicais, câncer de endométrio, DIP, pólipos uterinos.</div></li>
+              <li><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><div><b>Amenorréia</b> associada a Síndrome Ovariana Metabólica Poliendócrina (SOMP), hiperprolactinemia, hipotireoidismo, ganho ou perda de peso excessivas, neoplasias ginecológicas;</div></li>
+            </ul>
+            <p>Diagnóstico e tratamento em tempo oportuno também fazem parte da dignidade menstrual. É possível consultar fluxogramas de atendimento aos problemas e queixas mais comuns em saúde das pessoas com útero no “Protocolos da Atenção Básica: saúde das mulheres” disponível para acesso neste documento.</p>
+            <a class="botao botao--menta" href="https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_saude_mulheres.pdf" target="_blank" rel="noopener"><span>Protocolos da Atenção Básica</span><span class="botao__circulo"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+          </div>
+          <div class="lado lado--fixa" data-ancora data-ancora-altura=".cena-atencao">
+            <!-- cena animada: a médica respira e pisca, escreve, levanta a cabeça para olhar o texto
+                 e volta a escrever; em volta, três selos dos sinais do texto aparecem e flutuam -->
+            <div class="cena-atencao" role="img" aria-label="Ilustração: uma médica escreve na prancheta, olha para o texto ao lado e volta a escrever. Em volta, sinais de alerta: o calendário do ciclo, o fluxo e a cólica.">
+              <!-- três camadas no mesmo quadro: a cabeça fica atrás do corpo (a gola cobre o pé do
+                   pescoço) e a mão da caneta na frente. Os olhos são peças à parte: para olhar o
+                   texto, só eles se movem e a cabeça inclina de leve; o pescoço não muda -->
+              <span class="personagem">
+                <span class="personagem__cabeca" style="--pele:#B06445; --olho:#501825; --pisca:5.6s; --pd:-1.7s">
+                  <img src="imagens/atencao/cabeca-460.webp" srcset="imagens/atencao/cabeca-460.webp 460w, imagens/atencao/cabeca-920.webp 920w" sizes="(max-width: 899px) 340px, 460px" width="460" height="571" alt="" loading="lazy">
+                  <span class="olho" style="--ox:52.290%; --oy:21.849%; --ow:0.862%; --oh:0.825%"><i class="olho__pupila"></i><i class="palpebra" style="--px:-37.5%; --py:-31.6%; --pw:175%; --ph:163.2%"></i></span>
+                  <span class="olho" style="--ox:56.487%; --oy:22.201%; --ow:0.808%; --oh:0.825%"><i class="olho__pupila"></i><i class="palpebra" style="--px:-40%; --py:-31.6%; --pw:180%; --ph:163.2%"></i></span>
+                </span>
+                <img class="personagem__corpo" src="imagens/atencao/corpo-460.webp" srcset="imagens/atencao/corpo-460.webp 460w, imagens/atencao/corpo-920.webp 920w" sizes="(max-width: 899px) 340px, 460px" width="460" height="571" alt="" loading="lazy">
+                <img class="personagem__mao" src="imagens/atencao/mao-460.webp" srcset="imagens/atencao/mao-460.webp 460w, imagens/atencao/mao-920.webp 920w" sizes="(max-width: 899px) 340px, 460px" width="460" height="571" alt="" loading="lazy">
+              </span>
+              <span class="selo" style="--sx:30%; --sy:17%; --s:0"><i class="fa-solid fa-calendar-days"></i></span>
+              <span class="selo" style="--sx:69%; --sy:9%; --s:1"><i class="fa-solid fa-droplet"></i></span>
+              <span class="selo" style="--sx:77%; --sy:27%; --s:2"><i class="fa-solid fa-bolt"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 · INTEGRALIDADE -->
+        <article class="parada parada--direita" id="p-integralidade" data-parada="4">
+          <div class="lado lado--vazio" data-ancora>
+            <svg class="forma forma--coracao" style="--x:12%; --y:8%" viewBox="0 0 96 88" aria-hidden="true" focusable="false"><path d="M48 84C48 84 6 58 6 30C6 15 17 5 30 5c8 0 14 4 18 10c4-6 10-10 18-10c13 0 24 10 24 25c0 28-42 54-42 54Z" fill="var(--c-suave)"/><path d="M24 22c-5 2-8 7-8 12" fill="none" stroke="var(--c-hero-linha2)" stroke-width="5" stroke-linecap="round" opacity=".6"/></svg>
+            <svg class="forma forma--ciclo" style="--x:64%; --y:70%" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><circle cx="48" cy="48" r="38" fill="none" stroke="var(--fase-ovulacao)" stroke-width="12" stroke-dasharray="52 8" stroke-linecap="round" transform="rotate(-80 48 48)"/><circle cx="48" cy="48" r="13" fill="var(--c-destaque)"/></svg>
+          </div>
+          <div class="cartao">
+            <h2 class="cartao__titulo">Integralidade do cuidado</h2>
+            <p class="cartao__sobretitulo">A importância da integralidade do cuidado envolvendo o ciclo menstrual</p>
+            <p><span class="marca marca--texto">A menstruação é apenas uma fase do ciclo</span>, logo, quando estamos atendendo uma pessoa que menstrua é preciso observar e investigar toda sua totalidade:</p>
+            <ul class="itens">
+              <li><b>Compreensão de como o ciclo menstrual altera sua saúde física e emocional durante suas fases:</b> os principais hormônios envolvidos no ciclo menstrual (estrogênio e progesterona) tem um papel importante na manutenção da saúde do corpo, como a regulação dos níveis de açúcar e colesterol, tônus muscular, regulação do sono, frequência cardíaca, densidade óssea e a preparação para uma possível gravidez.</li>
+              <li><b>Transformações no climatério:</b> durante essa fase, as flutuações hormonais causam alteração no ciclo menstrual, na intensidade do fluxo sanguíneo e em outras mudanças físicas e emocionais.</li>
+              <li><b>Vivência da sexualidade durante o ciclo menstrual:</b> durante as diferentes fases do ciclo, o humor e a disposição física, assim como a lubrificação vaginal podem ser alteradas. Também é preciso desmistificar o sangue menstrual como algo sujo que impede a prática sexual, mas sempre salientar o uso de preservativo para prevenção de ISTS;</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 5 · HÁBITOS -->
+        <article class="parada parada--esquerda" id="p-habitos" data-parada="5">
+          <div class="cartao">
+            <h2 class="cartao__titulo">Hábitos de vida</h2>
+            <p>Hábitos de vida que influenciam na saúde menstrual: o ciclo menstrual é complexo e é <span class="marca marca--texto">influenciado por diversos hábitos de vida</span>.</p>
+            <div class="sanfonas">
+              <details open>
+                <summary>Alimentação</summary>
+                <p>A recomendação de uma alimentação variada, com maior participação de alimentos in natura ou minimamente processados, deve ser fundamentada principalmente na promoção da adequação nutricional e da saúde geral. O aumento do consumo de frutas e legumes, como fontes de vitaminas e minerais, bem como de peixe, leite e produtos lácteos, apresenta associações positivas com uma redução das dores menstruais<sup><a href="#ref-1" aria-label="Referência 1">1</a></sup></p>
+              </details>
+              <details>
+                <summary>Hidratação</summary>
+                <p>A ingestão de água desempenha um papel significativo na redução da concentração de vasopressina, logo, um estudo indica que beber mais água pode ser eficaz na redução das contrações uterinas, diminuindo a tensão e o medo, e pode ser considerada um analgésico natural no organismo<sup><a href="#ref-2" aria-label="Referência 2">2</a></sup></p>
+              </details>
+              <details>
+                <summary>Prática de atividade física</summary>
+                <p>O exercício provoca a libertação de β-endorfinas, analgésico natural do corpo, a nível cerebral, espinhal e periférico. Além disso, o exercício físico aumenta as citocinas anti-inflamatórias e reduz as citocinas pró-inflamatórias.Estudos revelaram que o exercício aeróbico de alta intensidade aumenta os níveis de progesterona e reduz a intensidade das dores menstruais, em comparação com a ausência de exercício. Além disso, a prática de atividade física pode aliviar os sintomas da dismenorreia, melhorando a circulação sanguínea e reduzindo a tensão nos músculos uterinos. Também se demonstrou que os alongamentos promovem a circulação e a flexibilidade muscular, o que pode ajudar a aliviar as cólicas abdominais. Aconselha-se atingir um total semanal mínimo de 90 minutos.<sup><a href="#ref-3" aria-label="Referência 3">3</a></sup></p>
+              </details>
+              <details>
+                <summary>Hábito de sono</summary>
+                <p>Ciclo anormal e sangramento intenso se associaram a pior qualidade, menor eficiência e menor duração do sono. Os hormônios atuantes no ciclo menstrual são influenciados pelo ritmo circadiano e hormônios do estresse, que por sua vez, são influenciados pelo sono.<sup><a href="#ref-4" aria-label="Referência 4">4</a></sup></p>
+              </details>
+            </div>
+          </div>
+          <div class="lado lado--fixa" data-ancora data-ancora-altura=".cenas">
+            <div class="cenas">
+              <img class="arte arte--cena" src="imagens/paradas/8a-232.webp" srcset="imagens/paradas/8a-232.webp 232w, imagens/paradas/8a-464.webp 464w" sizes="(max-width: 899px) 45vw, 232px" width="232" height="232" alt="Ilustração: uma jovem come mamão, com uma tigela de frutas ao lado." loading="lazy">
+              <img class="arte arte--cena" src="imagens/paradas/8b-232.webp" srcset="imagens/paradas/8b-232.webp 232w, imagens/paradas/8b-464.webp 464w" sizes="(max-width: 899px) 45vw, 232px" width="232" height="232" alt="Ilustração: uma mulher bebe um copo de água." loading="lazy">
+              <img class="arte arte--cena" src="imagens/paradas/8c-232.webp" srcset="imagens/paradas/8c-232.webp 232w, imagens/paradas/8c-464.webp 464w" sizes="(max-width: 899px) 45vw, 232px" width="232" height="232" alt="Ilustração: uma pessoa se alonga sobre um tapete." loading="lazy">
+              <img class="arte arte--cena" src="imagens/paradas/8d-232.webp" srcset="imagens/paradas/8d-232.webp 232w, imagens/paradas/8d-464.webp 464w" sizes="(max-width: 899px) 45vw, 232px" width="232" height="232" alt="Ilustração: uma mulher dorme tranquila." loading="lazy">
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 · MEDICAMENTOS -->
+        <article class="parada parada--direita" id="p-medicamentos" data-parada="6">
+          <div class="lado lado--fixa" data-ancora data-ancora-altura=".arte--objeto">
+            <img class="arte arte--objeto" src="imagens/paradas/9-380.webp" srcset="imagens/paradas/9-380.webp 380w, imagens/paradas/9-760.webp 760w" sizes="(max-width: 899px) 340px, 380px" width="380" height="294" alt="Ilustração: cartela de comprimidos, caixas de remédio e um frasco." loading="lazy">
+          </div>
+          <div class="cartao">
+            <h2 class="cartao__titulo">Ciclo menstrual e os medicamentos</h2>
+            <p>O acesso e o uso de medicamentos <span class="marca marca--texto">são contemplados na dignidade menstrual</span>.</p>
+            <div class="sanfonas">
+              <details open>
+                <summary>Métodos contraceptivos</summary>
+                <p>Quem faz uso de métodos contraceptivos hormonais podem ter sangramentos vaginais denominados “sangramento de privação”, resultado da queda de níveis hormonais após um período de uso de anticoncepcionais. Também existem métodos que suprimem a menstruação completamente, fazendo com que não haja sangramentos. Outros, podem apresentar sangramentos irregulares, chamados de “escapes”, gerando incômodo.</p>
+              </details>
+              <details>
+                <summary>Anticoagulantes</summary>
+                <p>O sangramento menstrual intenso é uma complicação comum, afetando cerca de 70% das mulheres que menstruam e usam anticoagulantes orais.<sup><a href="#ref-5" aria-label="Referência 5">5</a></sup></p>
+              </details>
+              <details>
+                <summary>Anti-inflamatórios</summary>
+                <p>Os anti-inflamatórios não esteroides (AINEs) exercem um impacto direto no ciclo menstrual, atuando principalmente na redução do fluxo sanguíneo, no alívio das cólicas e, em alguns casos, no atraso ou inibição temporária da ovulação. Isso ocorre porque esses medicamentos bloqueiam as ciclooxigenases (COX), reduzindo a produção de prostaglandinas.<sup><a href="#ref-6" aria-label="Referência 6">6</a></sup></p>
+              </details>
+              <details>
+                <summary>Antifibrinolíticos</summary>
+                <p>Atua sobre a quantidade de sangramento durante a menstruação, sendo o mais utilizado o ácido tranexâmico. Não regula o ciclo, ou seja, não muda a ovulação, o intervalo entre as menstruações nem os hormônios.<sup><a href="#ref-7" aria-label="Referência 7">7</a></sup></p>
+              </details>
+              <details>
+                <summary>Medicamentos que elevem a prolactina</summary>
+                <p>A prolactina elevada suprime o eixo gonadal, gerando desde o encurtamento da fase lútea até a amenorreia secundária e sintomas de baixo estrogênio. Antipsicóticos bloqueadores de D2 (como risperidona, haloperidol e amissulprida) elevam a prolactina e causam anovulação e amenorreia.<sup><a href="#ref-8" aria-label="Referência 8">8</a></sup></p>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 · INSUMOS (largo) -->
+        <article class="parada parada--larga" id="p-insumos" data-parada="7">
+          <div class="cartao" data-ancora data-ancora-x="0.25">
+            <div class="cartao__topo">
+              <div>
+                <h2 class="cartao__titulo">Acesso a insumos de manejo menstrual</h2>
+              </div>
+              <p>Esses insumos são os objetos utilizados por pessoas que menstruam para coletar ou absorver o sangue menstrual <span class="marca marca--texto">de forma segura, higiênica e digna</span>. Esses itens são essenciais para garantir a saúde, a mobilidade e a participação social.</p>
+            </div>
+            <ul class="insumos">
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3a-180.webp" srcset="imagens/paradas/3a-180.webp 180w, imagens/paradas/3a-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Absorvente externo descartável</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Troca a cada 3 a 6 h</p>
+                <p>troca entre 3-6 horas e descarte em lixo comum;</p>
+              </li>
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3b-180.webp" srcset="imagens/paradas/3b-180.webp 180w, imagens/paradas/3b-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Absorvente externo reutilizável</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Troca a cada 3 a 6 h</p>
+                <p>troca entre 3-6 horas, confeccionado em tecido, podem ser lavados e reutilizados.</p>
+              </li>
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3c-180.webp" srcset="imagens/paradas/3c-180.webp 180w, imagens/paradas/3c-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Calcinhas menstruais</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Troca conforme o fabricante</p>
+                <p>uso de tecidos que absorvem o fluxo menstrual, devem ser trocadas de acordo com o fabricante;</p>
+              </li>
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3d-180.webp" srcset="imagens/paradas/3d-180.webp 180w, imagens/paradas/3d-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Absorvente interno descartável</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Até 8 h de uso</p>
+                <p>inserido no canal vaginal, pode ser usado até 8 horas e deve ser descartado após. Oferece descrição e liberdade de movimento e pode ser usado por quem ainda não teve relações sexuais com penetração;</p>
+              </li>
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3e-180.webp" srcset="imagens/paradas/3e-180.webp 180w, imagens/paradas/3e-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Coletor menstrual</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Até 12 h de uso · dura até 3 anos</p>
+                <p>inserido no canal vaginal, criando um vácuo que coleta o sangue menstrual. Pode ser usado por até 12 horas e é reutilizável por até 3 anos;</p>
+              </li>
+              <li>
+                <img class="arte arte--insumo" src="imagens/paradas/3f-180.webp" srcset="imagens/paradas/3f-180.webp 180w, imagens/paradas/3f-360.webp 360w" sizes="(max-width: 480px) 96px, (max-width: 899px) 120px, 180px" width="180" height="180" alt="" loading="lazy">
+                <h3>Disco menstrual</h3>
+                <p class="uso"><i class="fa-solid fa-clock" aria-hidden="true"></i>Até 12 h de uso · dura até 3 anos</p>
+                <p>inserido no canal vaginal, não cria vácuo, mas também coleta o sangue menstrual. Com o disco é possível ter relação sexual com penetração. Pode ser usado por até 12 horas e é reutilizável por até 3 anos;</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 8 · INTERSECCIONALIDADES -->
+        <article class="parada parada--esquerda" id="p-interseccionalidades" data-parada="8">
+          <div class="cartao">
+            <h2 class="cartao__titulo">Interseccionalidades</h2>
+            <p>Atender uma pessoa que menstrua exige <span class="marca marca--texto">olhar para além da biologia</span>, enxergando como os fatores sociais presentes afetam sua saúde e sua dignidade. Algumas pessoas somam opressões que geram vivências únicas e, possivelmente, mais complexas:</p>
+            <ul class="vivencias">
+              <li><h3>Raça</h3><p>Adolescentes pretas e pardas, principalmente em situações socioeconômicas menores, sofrem mais com sintomas menstruais graves e maior dificuldade no acesso a cuidados de saúde. No Brasil 66,1% das meninas que não têm papel higiênico à sua disposição nos banheiros das escolas em que estudam são pretas/pardas. racismo estrutural que invisibiliza as queixas de saúde das pessoas negras.</p></li>
+              <li><h3>Identidade de gênero</h3><p>Para homens trans e outras pessoas fora da binaridade de gênero, a menstruação pode ser uma fonte de estresse, ansiedade, disforia e outros sentimentos negativos, o que pode resultar em um distanciamento das pessoas trans e os serviços de assistência à saúde.</p></li>
+              <li><h3>Pessoas com deficiência</h3><p>A desinformação sobre o cuidado menstrual dessa população resulta em falta de acesso a medicações adequadas, inacessibilidade nas instalações sanitárias, rede de apoio limitada ou nula para os cuidados menstruais, superproteção e violação do direito sexual e ou reprodutivo, desrespeito ao protagonismo e autonomia da pessoa.</p></li>
+              <li><h3>Condição social</h3><p>Pessoas que menstruam em situação de vulnerabilidade social podem não ter acesso a estrutura e instalações sanitárias, assim como ausência de insumos para realizar o manejo menstrual.</p></li>
+              <li><h3>Situação de rua</h3><p>A saúde menstrual é pouco priorizada diante das demais dificuldades relacionadas à falta de alimentação, higiene pessoal, moradia, renda ou saúde mental.</p></li>
+              <li><h3>Saúde mental</h3><p>Pode existir um agravamento dos sintomas pré-menstruais sobre perturbações psicóticas, bipolaridade, depressão, síndromes de pânico, transtornos alimentares, perturbação de personalidade emocionalmente instável e, até mesmo, o risco de internações psiquiátricas e tentativas de suicídios relacionadas à fase pré menstrual.</p></li>
+              <li><h3>Religião</h3><p>a religiosidade reverbera diretamente na dinâmica com o qual as mulheres vivenciam sua menstruação, dado que alguns estigmas mantém a visão da menstruação como algo sujo.</p></li>
+            </ul>
+          </div>
+          <div class="lado lado--fixa" data-ancora data-ancora-altura=".arte--alto">
+            <img class="arte arte--alto" src="imagens/paradas/10-420.webp" srcset="imagens/paradas/10-420.webp 420w, imagens/paradas/10-840.webp 840w" sizes="(max-width: 899px) 340px, 420px" width="420" height="601" alt="Ilustração: um grupo de pessoas com vivências diferentes, juntas: uma adolescente negra, um jovem trans, uma mulher em cadeira de rodas, uma senhora de lenço com um livro e uma mulher com cobertor e bolsa." loading="lazy">
+          </div>
+        </article>
+
+        <!-- 9 · EDUCAÇÃO (largo) -->
+        <article class="parada parada--larga" id="p-educacao" data-parada="9">
+          <div class="cartao" data-ancora data-ancora-x="0.75">
+            <div class="cartao__topo">
+              <div>
+                <h2 class="cartao__titulo">Como fazer educação em saúde menstrual</h2>
+              </div>
+              <p>A Política Nacional de Atenção Básica (2017) descreve como uma de suas responsabilidades estimular a participação popular, assim como atribui <span class="marca marca--texto">a todos os profissionais da APS</span> a realização de ações de educação em saúde à população. Veja os espaços que podem ser utilizados para ações de educação em saúde menstrual:</p>
+            </div>
+            <ul class="espacos">
+              <li>
+                <img class="arte arte--espaco" src="imagens/paradas/11a-320.webp" srcset="imagens/paradas/11a-320.webp 320w, imagens/paradas/11a-640.webp 640w" sizes="(max-width: 899px) 90vw, 280px" width="320" height="239" alt="Ilustração: uma enfermeira conversa com uma paciente no consultório." loading="lazy">
+                <h3>Atendimentos individuais</h3>
+                <p>Investigar a relação com o ciclo, aprofundar para além das queixas; orientações sobre os cuidados menstruais - oportunizar esse assunto nas coletas de citopatológico, prescrição de métodos contraceptivos, inserção de LARCs e acompanhamento do bolsa família;</p>
+              </li>
+              <li>
+                <img class="arte arte--espaco" src="imagens/paradas/11b-320.webp" srcset="imagens/paradas/11b-320.webp 320w, imagens/paradas/11b-640.webp 640w" sizes="(max-width: 899px) 90vw, 280px" width="320" height="239" alt="Ilustração: uma roda de conversa com pessoas de várias idades e uma profissional de saúde." loading="lazy">
+                <h3>Grupos de linha de cuidado</h3>
+                <p>pessoas que menstruam ocupam todos os espaços - grupos de mulheres, homens, idosos, DCNT, adolescentes, planejamento familiar;</p>
+              </li>
+              <li>
+                <img class="arte arte--espaco" src="imagens/paradas/11c-320.webp" srcset="imagens/paradas/11c-320.webp 320w, imagens/paradas/11c-640.webp 640w" sizes="(max-width: 899px) 90vw, 280px" width="320" height="239" alt="Ilustração: uma agente comunitária conversa na porta de uma casa com mãe e filha." loading="lazy">
+                <h3>Visitas domiciliares</h3>
+                <p>Importante para avaliação de possíveis vulnerabilidades e orientar cuidados menstruais adaptados às realidades observadas;</p>
+              </li>
+              <li>
+                <img class="arte arte--espaco" src="imagens/paradas/11d-320.webp" srcset="imagens/paradas/11d-320.webp 320w, imagens/paradas/11d-640.webp 640w" sizes="(max-width: 899px) 90vw, 280px" width="320" height="239" alt="Ilustração: um profissional de saúde fala com estudantes numa sala de aula." loading="lazy">
+                <h3>Atividades intersetoriais</h3>
+                <p>Atividades na escola (PSE), parcerias com ONGs, empresas ou instituições religiosas.</p>
+              </li>
+            </ul>
+            <div class="temas">
+              <h3>E o que pode ser falado nas ações de educação em saúde menstrual?</h3>
+              <ul>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>funcionamento do ciclo menstrual, suas fases;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>fatores que influenciam os sinais e sintomas pré-menstruais;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>desmitificação de mitos e tabus sobre a menstruação;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>sinais e sintomas de vulvovaginites para identificação de sinais de alarme;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>itens de manejo menstrual e forma de utilização;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>higiene íntima e dos itens de manejo menstrual;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>formas de interação dos métodos contraceptivos no ciclo menstrual;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>orientações sobre climatério e menopausa;</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i>orientações sobre o Programa Dignidade menstrual.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 · TRABALHO COLABORATIVO (largo) -->
+        <article class="parada parada--larga" id="p-colaborativo" data-parada="10">
+          <div class="cartao" data-ancora data-ancora-x="0.25">
+            <div class="cartao__topo">
+              <div>
+                <h2 class="cartao__titulo">Como ter um trabalho colaborativo na APS</h2>
+              </div>
+              <p>O atendimento às pessoas que menstruam <span class="marca marca--texto">deve ser multiprofissional</span>. Todos os profissionais devem acolher as demandas e realizar ações de educação em saúde menstrual. Veja como cada profissional pode colaborar, para além disso:</p>
+            </div>
+            <ul class="equipe">
+              <li><span class="busto" style="--fundo:#DDF2EC"><img class="arte arte--busto" src="imagens/paradas/12a-160.webp" srcset="imagens/paradas/12a-160.webp 160w, imagens/paradas/12a-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Médicos (as) e Enfermeiros (as)</h3><p>acolhimento e investigação de sofrimentos menstruais, prescrição e manejo de medicamentos sintomáticos e para controle de sintomas, orientação e prescrição de métodos contraceptivos;</p></div></li>
+              <li><span class="busto" style="--fundo:#FBE9B8"><img class="arte arte--busto" src="imagens/paradas/12b-160.webp" srcset="imagens/paradas/12b-160.webp 160w, imagens/paradas/12b-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Auxiliares e técnicos de enfermagem</h3><p>identificação de sinais de alarme para problemas menstruais e encaminhar para atendimento, se necessário;</p></div></li>
+              <li><span class="busto" style="--fundo:#FBDCD3"><img class="arte arte--busto" src="imagens/paradas/12c-160.webp" srcset="imagens/paradas/12c-160.webp 160w, imagens/paradas/12c-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Agentes Comunitários de Saúde</h3><p>mapeamento situações de vulnerabilidade no território e mobilizar parcerias com a rede comunitária para realização de ações sobre o tema;</p></div></li>
+              <li><span class="busto" style="--fundo:#DCE3F5"><img class="arte arte--busto" src="imagens/paradas/12d-160.webp" srcset="imagens/paradas/12d-160.webp 160w, imagens/paradas/12d-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Farmacêutico</h3><p>avaliação das condições de acesso a medicamentos para controle de dor e sangramento; orientação sobre alterações no ciclo menstrual devido efeito adverso de método contraceptivo; avaliação de ciclo menstrual desregulado e faz uso de polifarmácia</p></div></li>
+              <li><span class="busto" style="--fundo:#DDF2EC"><img class="arte arte--busto" src="imagens/paradas/12e-160.webp" srcset="imagens/paradas/12e-160.webp 160w, imagens/paradas/12e-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Assistente social</h3><p>orientação para dificuldades de acesso a itens de manejo menstrual relacionada à vulnerabilidade social importante; investigação de absenteísmo escolar em adolescentes em período menstrual;</p></div></li>
+              <li><span class="busto" style="--fundo:#FBE9B8"><img class="arte arte--busto" src="imagens/paradas/12f-160.webp" srcset="imagens/paradas/12f-160.webp 160w, imagens/paradas/12f-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Psicóloga</h3><p>acompanhamento de pessoas com dificuldade de aceitação e autocuidado com relação ao ciclo menstrual e seus sintomas;</p></div></li>
+              <li><span class="busto" style="--fundo:#FFC3AF"><img class="arte arte--busto arte--busto-cheio" src="imagens/paradas/12g-160.webp" srcset="imagens/paradas/12g-160.webp 160w, imagens/paradas/12g-320.webp 320w" sizes="(max-width: 899px) 84px, 120px" width="160" height="160" alt="" loading="lazy"></span><div><h3>Nutricionista</h3><p>pessoas com desnutrição ou sobrepeso apresentando alterações menstruais.</p></div></li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+      <div class="apoio apoio--frente" aria-hidden="true">
+        <img class="apoio__peca apoio__peca--dir" data-ancora="p-ciclo" style="--y:10.61%; --dy:240px; --dx:590px; --t:480px; --r:-24deg; --e:1" src="imagens/apoio/absorvente-480.webp" srcset="imagens/apoio/absorvente-480.webp 480w, imagens/apoio/absorvente-960.webp 960w" sizes="480px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq" data-ancora="p-atencao" style="--y:17.68%; --dy:260px; --dx:-1030px; --t:440px; --r:12deg; --e:1" src="imagens/apoio/gota-480.webp" srcset="imagens/apoio/gota-480.webp 480w, imagens/apoio/gota-960.webp 960w" sizes="440px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir" data-ancora="p-habitos" style="--y:38.70%; --dy:260px; --dx:580px; --t:460px; --r:28deg; --e:1" src="imagens/apoio/coletor-480.webp" srcset="imagens/apoio/coletor-480.webp 480w, imagens/apoio/coletor-960.webp 960w" sizes="460px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq" data-ancora="p-insumos" style="--y:56.79%; --dy:420px; --dx:-1065px; --t:460px; --r:-10deg; --e:1" src="imagens/apoio/calendario-480.webp" srcset="imagens/apoio/calendario-480.webp 480w, imagens/apoio/calendario-960.webp 960w" sizes="460px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir" data-ancora="p-interseccionalidades" style="--y:66.09%; --dy:300px; --dx:640px; --t:440px; --r:-16deg; --e:-1" src="imagens/apoio/gotas-480.webp" srcset="imagens/apoio/gotas-480.webp 480w, imagens/apoio/gotas-960.webp 960w" sizes="440px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--esq" data-ancora="p-educacao" style="--y:82.22%; --dy:560px; --dx:-1075px; --t:470px; --r:18deg; --e:1" src="imagens/apoio/absorvente-pano-480.webp" srcset="imagens/apoio/absorvente-pano-480.webp 480w, imagens/apoio/absorvente-pano-960.webp 960w" sizes="470px" alt="" loading="lazy" decoding="async">
+        <img class="apoio__peca apoio__peca--dir" data-ancora="p-colaborativo" style="--y:90.70%; --dy:320px; --dx:610px; --t:460px; --r:-22deg; --e:1" src="imagens/apoio/coletor-deitado-480.webp" srcset="imagens/apoio/coletor-deitado-480.webp 480w, imagens/apoio/coletor-deitado-960.webp 960w" sizes="460px" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- ============ CHEGADA: O TERRITÓRIO ============ -->
+    <!-- o território em três camadas que sobem em velocidades diferentes: morros, o bairro com a
+         escola e a UBS, e a vegetação com as pessoas chegando. O chão da frente é o petróleo do Programa -->
+    <section class="chegada" role="img" aria-label="Ilustração: o território da UBS. Morros ao fundo, um bairro com casas, a escola e a unidade de saúde, e na frente pessoas da comunidade e uma agente comunitária caminhando entre plantas.">
+      <img class="camada camada--fundo" data-camada="0.06" style="--razao:3.0" src="imagens/territorio/4a-1440.webp" srcset="imagens/territorio/4a-900.webp 900w, imagens/territorio/4a-1440.webp 1440w, imagens/territorio/4a-2400.webp 2400w" sizes="max(100vw, 900px)" width="1440" height="480" alt="" loading="lazy">
+      <div class="passaros" aria-hidden="true" data-camada="0.03">
+        <span class="bando bando--a"><i style="--d:0s; --s:1"><svg class="passaro" viewBox="0 0 24 12" focusable="false"><path d="M1 4Q6 0 12 8Q18 0 23 4"/></svg></i><i style="--d:-.13s; --s:.8; --dx:-34px; --dy:12px"><svg class="passaro" viewBox="0 0 24 12" focusable="false"><path d="M1 4Q6 0 12 8Q18 0 23 4"/></svg></i><i style="--d:-.27s; --s:.9; --dx:-62px; --dy:-6px"><svg class="passaro" viewBox="0 0 24 12" focusable="false"><path d="M1 4Q6 0 12 8Q18 0 23 4"/></svg></i></span>
+        <span class="bando bando--b"><i style="--d:-.2s; --s:.75"><svg class="passaro" viewBox="0 0 24 12" focusable="false"><path d="M1 4Q6 0 12 8Q18 0 23 4"/></svg></i><i style="--d:-.05s; --s:.65; --dx:-26px; --dy:9px"><svg class="passaro" viewBox="0 0 24 12" focusable="false"><path d="M1 4Q6 0 12 8Q18 0 23 4"/></svg></i></span>
+      </div>
+      <div class="camada camada--meio" data-camada="0.14" style="--razao:4.334">
+        <img class="camada__plano" src="imagens/territorio/4b-1440.webp" srcset="imagens/territorio/4b-900.webp 900w, imagens/territorio/4b-1440.webp 1440w, imagens/territorio/4b-2400.webp 2400w" sizes="max(100vw, 900px)" alt="" loading="lazy">
+        <!-- a bandeira da escola, presa no topo do mastro, tremulando no mesmo vento das plantas -->
+        <span class="bandeira" style="--bx:25.76%; --by:2.05%" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i></span>
+        <!-- gente nas janelas, na varanda, nas lajes e na loja: cada vão é um recorte do desenho; a moldura
+             (o mesmo pedaço com o vidro transparente) passa na frente da pessoa. O braço acena de tempos em tempos. -->
+        <span class="vao" style="--x:7.323%; --y:50.342%; --w:2.494%; --h:13.406%" aria-hidden="true">
+          <span class="aceno aceno--esq" style="--l:36.7%; --b:34.7%; --a:56.1%; --ar:0.8204; --cx:25%; --cy:47%; --px:12%; --t:9s; --d:-1s"><img class="aceno__corpo" src="imagens/territorio/gente/j1.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j1.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v1.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:14.899%; --y:50.342%; --w:2.683%; --h:11.765%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:7.1%; --b:14.0%; --a:69.8%; --ar:0.8172; --cx:72%; --cy:52%; --px:85%; --t:11s; --d:-6s"><img class="aceno__corpo" src="imagens/territorio/gente/j2.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j2.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v2.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:19.444%; --y:50.205%; --w:3.441%; --h:9.986%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:31.2%; --b:-9.6%; --a:76.7%; --ar:0.7788; --cx:68%; --cy:52%; --px:82%; --t:8s; --d:-3s"><img class="aceno__corpo" src="imagens/territorio/gente/j3.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j3.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v3.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:27.304%; --y:50.205%; --w:3.441%; --h:9.986%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:32.7%; --b:-9.6%; --a:76.7%; --ar:0.8224; --cx:73%; --cy:50%; --px:86%; --t:8.6s; --d:-7s"><img class="aceno__corpo" src="imagens/territorio/gente/j4.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j4.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v4.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:67.866%; --y:43.502%; --w:4.419%; --h:19.152%" aria-hidden="true">
+          <span class="aceno aceno--esq" style="--l:25.0%; --b:-8.6%; --a:58.6%; --ar:0.7837; --cx:20%; --cy:55%; --px:10%; --t:10s; --d:-2s"><img class="aceno__corpo" src="imagens/territorio/gente/j5.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j5.webp" alt="" loading="lazy"></span>
+        </span>
+        <span class="vao" style="--x:73.643%; --y:50.616%; --w:2.052%; --h:9.85%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:11.8%; --b:-5.6%; --a:80.6%; --ar:0.8708; --cx:72%; --cy:45%; --px:86%; --t:12s; --d:-9s"><img class="aceno__corpo" src="imagens/territorio/gente/j6.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j6.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v6.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:81.692%; --y:18.331%; --w:3.535%; --h:16.279%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:33.0%; --b:-4.2%; --a:70.6%; --ar:0.809; --cx:76%; --cy:48%; --px:87%; --t:9.5s; --d:-5s"><img class="aceno__corpo" src="imagens/territorio/gente/j7.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j7.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v7.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:93.277%; --y:52.941%; --w:2.494%; --h:12.859%" aria-hidden="true">
+          <span class="aceno aceno--esq" style="--l:36%; --b:1.1%; --a:85.1%; --ar:0.6157; --cx:24%; --cy:45%; --px:12%; --t:10.5s; --d:-8s"><img class="aceno__corpo" src="imagens/territorio/gente/j8.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j8.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v8.webp" alt="" loading="lazy">
+        </span>
+        <span class="vao" style="--x:73.864%; --y:76.607%; --w:2.715%; --h:14.501%" aria-hidden="true">
+          <span class="aceno aceno--dir" style="--l:15.1%; --b:-5.7%; --a:58.5%; --ar:0.9751; --cx:82%; --cy:66%; --px:90%; --t:13s; --d:-4s"><img class="aceno__corpo" src="imagens/territorio/gente/j9.webp" alt="" loading="lazy"><img class="aceno__braco" src="imagens/territorio/gente/j9.webp" alt="" loading="lazy"></span>
+          <img class="vao__moldura" src="imagens/territorio/gente/m-v9.webp" alt="" loading="lazy">
+        </span>
+        <!-- a porta da UBS abre de vez em quando e alguém da equipe passa lá dentro, atrás do balcão -->
+        <span class="porta" style="--x:48.422%; --y:76.197%; --w:3.125%; --h:18.741%" aria-hidden="true">
+          <svg class="porta__dentro" viewBox="0 0 99 137" preserveAspectRatio="none"><rect width="99" height="137" fill="#d5ebe0"/><rect x="56" y="14" width="24" height="29" rx="1.5" fill="#f6e6d3" stroke="#2e050e" stroke-width="2.5"/><path d="M65.5 21.5h5v5.5h5.5v5h-5.5v5.5h-5v-5.5H60v-5h5.5z" fill="#f67a62"/><circle cx="24" cy="24" r="8" fill="#f6e6d3" stroke="#2e050e" stroke-width="2.5"/><path d="M24 24v-4.5M24 24h3.5" stroke="#2e050e" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="passante" style="--ar:0.6064"><img src="imagens/territorio/gente/u1.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.3775"><img src="imagens/territorio/gente/u3.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5042"><img src="imagens/territorio/gente/u4.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5157"><img src="imagens/territorio/gente/u2.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5146"><img src="imagens/territorio/gente/u6.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5678"><img src="imagens/territorio/gente/u7.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5511"><img src="imagens/territorio/gente/u5.webp" alt="" loading="lazy"></span>
+          <span class="passante" style="--ar:0.5065"><img src="imagens/territorio/gente/u8.webp" alt="" loading="lazy"></span>
+          <svg class="porta__balcao" viewBox="0 0 99 60" preserveAspectRatio="none"><rect x="-3" y="1.5" width="105" height="8" fill="#f6e6d3" stroke="#2e050e" stroke-width="2.5"/><rect x="-3" y="9.5" width="105" height="53" fill="#d7a03b" stroke="#2e050e" stroke-width="2.5"/><path d="M-3 24h105" stroke="#9aceb7" stroke-width="6"/></svg>
+          <img class="porta__folha porta__folha--esq" src="imagens/territorio/gente/porta-esq.webp" alt="" loading="lazy">
+          <img class="porta__folha porta__folha--dir" src="imagens/territorio/gente/porta-dir.webp" alt="" loading="lazy">
+        </span>
+      </div>
+      <!-- frente em dois planos: plantas de trás com o chão e moitas baixas na frente, cada um com a
+           sua velocidade de parallax e balançando com o vento. Os personagens entram aqui depois -->
+      <div class="camada camada--frente" style="--razao:3.37">
+        <!-- gente parada conversando na rua, atrás das plantas (o chão é o do fundo) -->
+        <div class="rua" data-camada="0.2" aria-hidden="true">
+          <span class="grupo" style="--gx:35.6%; --recuo:4.9cqw; --gh:7cqw; --ar:1.5299">
+            <img class="falante" style="--fx:0.0%; --fw:28.71%; --t:4.6s; --d:-1.2s; --df:-0.4s" src="imagens/territorio/gente/g1-1.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:40.39%; --fw:24.98%; --t:5.3s; --d:-3.1s; --df:-1.9s" src="imagens/territorio/gente/g1-2.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:71.02%; --fw:28.93%; --t:4.9s; --d:-2.2s; --df:-2.8s" src="imagens/territorio/gente/g1-3.webp" alt="" loading="lazy">
+          </span>
+          <span class="grupo" style="--gx:54.6%; --recuo:5.6cqw; --gh:7.4cqw; --ar:1.2741">
+            <img class="falante" style="--fx:0.0%; --fw:35.47%; --t:5.6s; --d:-0.6s; --df:-1.1s" src="imagens/territorio/gente/g2-1.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:55.5%; --fw:44.5%; --t:4.4s; --d:-4s; --df:-2.3s" src="imagens/territorio/gente/g2-2.webp" alt="" loading="lazy">
+          </span>
+          <span class="grupo" style="--gx:66.4%; --recuo:3.8cqw; --gh:6.5cqw; --ar:1.4144">
+            <img class="falante" style="--fx:0.0%; --fw:23.02%; --t:5.1s; --d:-1.7s; --df:-0.2s" src="imagens/territorio/gente/g3-1.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:30.58%; --fw:39.37%; --t:4.8s; --d:-3.5s; --df:-1.4s" src="imagens/territorio/gente/g3-2.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:75.19%; --fw:24.76%; --t:5.4s; --d:-2.6s; --df:-2.6s" src="imagens/territorio/gente/g3-3.webp" alt="" loading="lazy">
+          </span>
+          <span class="grupo" style="--gx:24.2%; --recuo:3.2cqw; --gh:6.3cqw; --ar:1.5068">
+            <img class="falante" style="--fx:0.0%; --fw:63.1%; --t:4.7s; --d:-0.9s; --df:-3s" src="imagens/territorio/gente/g4-1.webp" alt="" loading="lazy">
+            <img class="falante" style="--fx:79.61%; --fw:20.39%; --t:5.2s; --d:-3.8s; --df:-0.8s" src="imagens/territorio/gente/g4-2.webp" alt="" loading="lazy">
+          </span>
+        </div>
+        <img class="camada__plano" data-camada="0.2" data-vento="28" style="--vento-a:.4deg; --vento-b:-1.2deg; --vento-t:5.2s" src="imagens/territorio/4c-tras-1440.webp" srcset="imagens/territorio/4c-tras-900.webp 900w, imagens/territorio/4c-tras-1440.webp 1440w, imagens/territorio/4c-tras-2400.webp 2400w" sizes="max(100vw, 900px)" alt="" loading="lazy">
+        <img class="camada__plano camada__plano--frente" data-camada="0.32" data-vento="30" style="--vento-a:.8deg; --vento-b:-2.2deg; --vento-t:4.1s" src="imagens/territorio/4c-frente-1440.webp" srcset="imagens/territorio/4c-frente-900.webp 900w, imagens/territorio/4c-frente-1440.webp 1440w, imagens/territorio/4c-frente-2400.webp 2400w" sizes="max(100vw, 900px)" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMA ============ -->
+    <section class="programa granulado" id="programa">
+      <div class="programa__padrao" aria-hidden="true"><span></span></div>
+      <div class="container programa__grade">
+        <div class="programa__texto">
+          <h2 class="programa__titulo">Programa Dignidade Menstrual</h2>
+          <p>Esse é o programa nacional que busca auxiliar na luta contra a pobreza menstrual. A UBS é um dos pontos de apoio para garantir informações sobre o programa e o acesso à autorização para retirada dos absorventes.</p>
+          <a class="botao botao--claro" href="https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2024/dignidademenstrual" target="_blank" rel="noopener"><span>Cartilha do Programa</span><span class="botao__circulo"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+        </div>
+        <ol class="pilha">
+          <li class="pilha__cartao" style="--i:0">
+            <h3>Quem tem direito</h3>
+            <p class="pilha__resposta">pessoas entre <b>10 e 49 anos</b> inscritas no CadÚnico com renda mensal de até <b>R$218</b>; seja estudante da rede pública com renda per capita de até ½ SM ou; esteja em situação de rua.</p>
+          </li>
+          <li class="pilha__cartao" style="--i:1">
+            <h3>O que é necessário</h3>
+            <p class="pilha__resposta">apresentar a Autorização do Programa Dignidade Menstrual gerada pelo <b>Meu SUS Digital</b>, pela própria pessoa, em qualquer <b>Farmácia Popular</b></p>
+          </li>
+          <li class="pilha__cartao" style="--i:2">
+            <h3>O que a pessoa tem direito</h3>
+            <p class="pilha__resposta pilha__resposta--grande">40 absorventes a cada 56 dias.</p>
+          </li>
+          <li class="pilha__cartao" style="--i:3">
+            <h3>O que mais o Programa faz</h3>
+            <p class="pilha__resposta">estimula o desenvolvimento de atividades de educação em saúde menstrual para trabalhadores da saúde, pessoas que menstruam e toda comunidade, a fim de combater os estigmas e a desinformação sobre o ciclo menstrual.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PARA SABER MAIS ============ -->
+    <section class="saber-mais" id="saber-mais">
+      <div class="container">
+        <h2 class="secao__titulo">Para saber mais</h2>
+        <ul class="leituras">
+          <li class="leitura">
+            <a href="https://editora.redeunida.org.br/wp-content/uploads/2024/10/Livro-Dignidade-Menstrual.pdf" target="_blank" rel="noopener">
+              <img class="capa" src="imagens/capas/livro-132.webp" srcset="imagens/capas/livro-132.webp 132w, imagens/capas/livro-264.webp 264w" sizes="(max-width: 899px) 96px, 132px" width="132" height="187" alt="" loading="lazy">
+              <div class="leitura__texto"><h3>Livro Dignidade Menstrual: para quem?</h3><p class="leitura__fonte">Editora Rede UNIDA<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+          <li class="leitura">
+            <a href="https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_saude_mulheres.pdf" target="_blank" rel="noopener">
+              <img class="capa" src="imagens/capas/protocolos-132.webp" srcset="imagens/capas/protocolos-132.webp 132w, imagens/capas/protocolos-264.webp 264w" sizes="(max-width: 899px) 96px, 132px" width="132" height="187" alt="" loading="lazy">
+              <div class="leitura__texto"><h3>Protocolos da Atenção Básica: saúde das mulheres</h3><p class="leitura__fonte">Ministério da Saúde<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+          <li class="leitura leitura--texto">
+            <a href="https://prefeitura.sp.gov.br/documents/d/saude/protocolo_enfermagem_mulher_out25-1-pdf" target="_blank" rel="noopener">
+              <div class="leitura__texto"><h3>Protocolo de Enfermagem 2025 - Atenção à Saúde da Mulher</h3><p class="leitura__fonte">Prefeitura de São Paulo<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+          <li class="leitura leitura--texto">
+            <a href="https://www.unicef.org/brazil/media/14456/file/dignidade-menstrual_relatorio-unicef-unfpa_maio2021.pdf" target="_blank" rel="noopener">
+              <div class="leitura__texto"><h3>Relatório UNICEP: Pobreza Menstrual no Brasil</h3><p class="leitura__fonte">UNICEF e UNFPA<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+          <li class="leitura leitura--texto">
+            <a href="https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2024/dignidademenstrual" target="_blank" rel="noopener">
+              <div class="leitura__texto"><h3>Cartilha “Programa Dignidade Menstrual” - Ministério da Saúde</h3><p class="leitura__fonte">Ministério da Saúde<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+          <li class="leitura leitura--texto">
+            <a href="https://www.unasus.gov.br/cursos/curso/47110" target="_blank" rel="noopener">
+              <div class="leitura__texto"><h3>Curso UNASUS - Dignidade Menstrual</h3><p class="leitura__fonte">UNA-SUS · curso<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></p></div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ REFERÊNCIAS ============ -->
+    <section class="referencias" id="referencias">
+      <div class="container">
+        <h2 class="secao__titulo secao__titulo--menor">Referências</h2>
+        <ol>
+          <li id="ref-1">Meza AC, Smaniotto MR, Silva RA da, Stumpf AA, Nechar MO, Braga SG. DIETOTERAPIA NA SÍNDROME PRÉ-MENSTRUAL E NA DISMENORREIA: UMA REVISÃO NARRATIVA DA LITERATURA. REASE [Internet]. 30 de outubro de 2026 [citado 10 de novembro de 2026];12(10):1-20. Disponível em: <a href="https://periodicorease.pro.br/rease/article/view/31400" target="_blank" rel="noopener">https://periodicorease.pro.br/rease/article/view/31400</a></li>
+          <li id="ref-2">Torkan, Behnaz et al. “The role of water intake in the severity of pain and menstrual distress among females suffering from primary dysmenorrhea: a semi-experimental study.” BMC women's health vol. 21,1 40. 28 Jan. 2021, doi:10.1186/s12905-021-01184-w</li>
+          <li id="ref-3">Xiang Y, Li Q, Lu Z, Yu Z, Ma G, Liu S and Li Y (2025) Efficacy and safety of therapeutic exercise for primary dysmenorrhea: a systematic review and meta-analysis. Front. Med. 12:1540557. doi: 10.3389/fmed.2025.1540557</li>
+          <li id="ref-4">Jeon, Bomin, and Jihyun Baek. “Menstrual disturbances and its association with sleep disturbances: a systematic review.” BMC women's health vol. 23,1 470. 1 Sep. 2023, doi:10.1186/s12905-023-02629-0</li>
+          <li id="ref-5">Samuelson Bannow, Bethany. “Management of heavy menstrual bleeding on anticoagulation.” Hematology. American Society of Hematology. Education Program vol. 2020,1 (2020): 533-537. doi:10.1182/hematology.2020000138</li>
+          <li id="ref-6">Bofill Rodriguez, Magdalena et al. “Non-steroidal anti-inflammatory drugs for heavy menstrual bleeding.” The Cochrane database of systematic reviews vol. 9,9 CD000400. 19 Sep. 2019, doi:10.1002/14651858.CD000400.pub4</li>
+          <li id="ref-7">Bryant-Smith, Alison C et al. “Antifibrinolytics for heavy menstrual bleeding.” The Cochrane database of systematic reviews vol. 4,4 CD000249. 15 Apr. 2018, doi:10.1002/14651858.CD000249.pub2</li>
+          <li id="ref-8">Junqueira, Daniela R et al. “Clinical Presentations of Drug-Induced Hyperprolactinaemia: A Literature Review.” Pharmaceutical medicine vol. 37,2 (2023): 153-166. doi:10.1007/s40290-023-00462-2</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__chamada">
+        <p class="rodape__titulo">Leve o guia com você</p>
+        <a class="botao botao--roxo" href="guia-dignidade-menstrual.pdf" download><span>Baixar o guia em PDF</span><span class="botao__circulo"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></span></a>
+      </div>
+      <div class="rodape__grade">
+        <div>
+          <p class="rodape__rotulo">Autoria</p>
+          <div class="rodape__pessoa">
+            <img class="rodape__foto" src="imagens/autoria/giovanna.webp" width="96" height="96" alt="Foto de Giovanna Brunna da Silva Justino" loading="lazy">
+            <p class="rodape__nome">Giovanna Brunna da Silva Justino</p>
+          </div>
+          <p class="rodape__bio">Fez o mestrado no PROFSAÚDE, o Programa de Pós-Graduação em Saúde da Família, na Universidade Federal de São Paulo (Unifesp), com a dissertação <i>Dignidade Menstrual: práticas e saberes profissionais na Atenção Primária à Saúde</i>. A pesquisa ouviu profissionais de uma Unidade Básica de Saúde da região sudeste de São Paulo sobre o que sabem e como fazem a educação em saúde menstrual, e este guia é o produto técnico-tecnológico que nasceu dela.</p>
+          <p class="rodape__rotulo">Orientação</p>
+          <p class="rodape__nome">Cláudia Fegadolli</p>
+          <p class="rodape__bio">PROFSAÚDE, Universidade Federal de São Paulo (Unifesp).</p>
+        </div>
+        <div>
+          <p class="rodape__rotulo">Produto técnico-tecnológico</p>
+          <img class="rodape__logo" src="imagens/logo_prof-saude-horizontal.png" alt="PROFSAÚDE, Mestrado Profissional em Saúde da Família. Realização: ABRASCO, Fiocruz e Ministério da Saúde." width="332" height="33">
+          <p class="rodape__bio">Guia produzido no mestrado de Giovanna Brunna da Silva Justino, com base no livro <i>Dignidade Menstrual: para quem?</i> (Editora Rede UNIDA) e nos documentos listados em Para saber mais e Referências.</p>
+        </div>
+      </div>
+    </div>
+    <div class="assinatura">
+      <span>design &amp; desenvolvimento |</span>
+      <a href="https://www.nandadias.com.br/" target="_blank" rel="noopener noreferrer">Nanda Dias
+        <svg viewBox="0 0 103 66" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M1.42245 20.8965C0.906767 23.6038 0.309329 25.7862 3.31213 23.1536C4.50845 22.1048 11.2942 14.1753 11.3433 17.9045C11.3639 19.4699 10.4401 25.6416 12.7606 22.4187C13.6562 21.1748 12.9298 25.4589 13.2855 25.7257C13.6288 25.9831 23.9296 10.0678 24.5449 9.26962C25.2156 8.39948 34.2735 -2.29897 34.4658 2.02582C35.1255 16.871 29.951 32.2357 26.0934 46.3548C24.6965 51.4674 23.2596 56.6454 22.7864 61.9447C22.4907 65.2564 23.4573 60.4237 23.6263 59.6351"/>
+          <path d="M39.6888 24.6758C33.6305 23.3041 30.01 22.5395 25.5686 27.6153C24.0072 29.3998 19.3341 38.7218 23.8364 40.0558C25.5948 40.5768 27.2159 39.0279 28.2981 37.9037C31.9863 34.0725 35.2119 29.8051 38.9014 25.9619C42.448 22.2675 39.6187 28.9167 39.1114 30.7648C38.7747 31.9914 35.7999 40.7002 39.0589 36.0927C40.8095 33.6177 42.9385 28.5127 45.8303 27.1429C46.4027 26.8718 44.8563 34.172 44.7017 34.8592C44.5321 35.6127 44.2242 36.6349 44.9904 35.3578C46.4006 33.0075 47.9097 30.6412 49.7671 28.6127C52.7623 25.3416 50.1921 33.5661 50.1083 34.9904C49.9183 38.2197 52.5118 31.9842 53.389 30.9223C55.5899 28.2581 55.2787 32.2607 55.2787 33.6781C55.2787 34.5511 54.7528 40.4038 55.8561 37.3787C58.6163 29.8105 62.4845 22.2857 67.3255 15.831C67.5009 15.5971 71.3396 10.415 72.1022 11.3955C73.6817 13.4263 71.5238 21.0924 71.1311 23.2061C68.716 36.2035 64.801 48.8959 62.6537 61.9447C62.1415 65.0576 61.0447 66.1035 62.8375 63.4145"/>
+          <path d="M73.7032 30.3449C74.5885 26.2505 72.7232 34.892 72.3909 35.8565C72.158 36.5324 71.3411 40.2956 71.3411 37.9037"/>
+          <path d="M75.1204 24.2034C79.222 26.3519 79.163 22.3137 75.1204 22.3137"/>
+          <path d="M84.5688 29.8725C81.0037 29.9309 78.4716 29.9997 77.115 33.6519C76.4232 35.5144 75.8873 38.474 78.7685 36.8276C80.4032 35.8935 81.9237 34.6331 83.2303 33.2844C83.2828 33.2303 84.428 31.538 84.5426 32.3396C84.6399 33.0213 83.9547 37.4324 84.3063 37.5887C85.6421 38.1824 90.6742 31.4869 91.3402 30.7649C92.4803 29.5288 93.6348 28.1895 94.9621 27.1429C96.7102 25.7646 96.3794 28.0825 96.3794 29.2951C96.3794 33.305 97.2811 38.4177 96.1431 42.2867C95.8027 43.4441 96.8196 40.8714 97.3242 40.2658"/>
+          <path d="M91.1829 50.6591C93.2903 50.4797 100.025 51.2651 101.576 49.7142"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="pagina.js"></script>
+</body>
+</html>

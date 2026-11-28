@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- seta do cursor: cantos arredondados (o traço grosso na mesma cor arredonda as quinas), contorno branco e sombra leve -->
+  <defs><filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#2A0A12" flood-opacity=".35"/></filter></defs>
+  <path d="M6 5L6 22.5L10.8 18.3L14.4 26.2L17.6 24.8L14.1 17.1L20.6 16.8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="5.2" stroke-linejoin="round" filter="url(#s)"/>
+  <path d="M6 5L6 22.5L10.8 18.3L14.4 26.2L17.6 24.8L14.1 17.1L20.6 16.8Z" fill="#D7444C" stroke="#D7444C" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
