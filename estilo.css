@@ -807,6 +807,10 @@ div.camada--meio { aspect-ratio: var(--razao); }
 .rodape__pessoa { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
 .rodape__pessoa .rodape__nome { margin: 0; }
 .rodape__foto { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; background: var(--c-claro); }
+/* a orientação vem com menos destaque que a autoria: foto pequena e nome um ponto menor */
+.rodape__pessoa--orientacao { gap: 12px; margin-bottom: 8px; }
+.rodape__pessoa--orientacao .rodape__foto { width: 48px; height: 48px; }
+.rodape__pessoa--orientacao .rodape__nome { font-size: 18px; }
 .rodape__bio { max-width: 52ch; margin: 0; color: var(--tinta-suave); line-height: 1.55; }
 .pendente { color: var(--c-sangue); font-weight: 600; }
 
